@@ -48,7 +48,7 @@ function coberturaVsDefectos(){
     const {lines,branches}=Object.entries(c).find(([k])=>k.endsWith(archivo))[1];
     const estados={};
     for(const m of f.mutants) estados[m.status]=(estados[m.status]||0)+1;
-    return {archivo,lineas:lines.pct,ramas:branches.pct,...estados,puntaje:100*((estados.Killed||0)+(estados.Timeout||0))/f.mutants.length};
+    return {archivo,lineas:lines.pct,ramas:branches.pct,...estados,puntaje:100*((estados.Killed||0)+(estados.Timeout||0))/(f.mutants.length-(estados.Ignored||0))};
   });
 }
 (async () => {
@@ -64,3 +64,4 @@ function coberturaVsDefectos(){
     process.exit(1);
   }
 })();
+
