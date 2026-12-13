@@ -1,35 +1,37 @@
-// Parte 1 · Sección 2: la búsqueda binaria del Autónomo 1 con pruebas basadas en propiedades,
-// de contrato y de mutación.
-// Ejecutar: npx jasmine p1s2_busqueda_avanzada.spec.js   ·   mutación: npx stryker run
-const fc = require('fast-check'); // librería de pruebas basadas en propiedades
-
-function busquedaBinaria(lista, valor) { // pega aquí tu función del Autónomo 1
-  // TODO: tu implementación comentada línea a línea
-  throw new Error('Pega tu búsqueda binaria del Autónomo 1');
+function busquedaBinaria(arreglo, objetivo) { // AA1, intervalo cerrado
+  let izquierda = 0; // primer candidato
+  let derecha = arreglo.length - 1; // último candidato
+  while (izquierda <= derecha) { // aún hay candidatos
+    const medio = Math.floor((izquierda + derecha) / 2); // pivote inferior
+    if (arreglo[medio] === objetivo) return medio; // coincidencia
+    if (arreglo[medio] < objetivo) izquierda = medio + 1; // descarta izquierda
+    else derecha = medio - 1; // descarta derecha
+  }
+  return -1; // intervalo vacío
 }
-// Stryker disable all : desde aquí son pruebas; Stryker solo muta la función de arriba
-
-// ---------------- Contrato: precondiciones y postcondiciones ----------------
-function conContrato(lista, valor) { // envuelve la función y verifica el contrato
-  // TODO: comprueba las precondiciones (¿qué debe cumplir la entrada?), llama a busquedaBinaria
-  //       y comprueba la postcondición (¿qué debe cumplir el resultado?). Lanza un Error si no se cumple.
-  return busquedaBinaria(lista, valor);
-}
-
-const listaOrdenada = fc.array(fc.integer({ min: -50, max: 50 })).map((l) => l.sort((a, b) => a - b)); // generador
-
-describe('Búsqueda binaria · pruebas basadas en propiedades', () => {
-  it('si devuelve una posición, en esa posición está el valor', () => {
-    fc.assert(fc.property(listaOrdenada, fc.integer({ min: -50, max: 50 }), (l, v) => {
-      const r = busquedaBinaria(l, v); // se ejecuta con cientos de listas generadas
-      return r === -1 || l[r] === v; // propiedad que siempre debe cumplirse
-    }));
+// Stryker disable all
+if(typeof module!=='undefined') module.exports={busquedaBinaria};
+if(typeof describe==='function'){
+  const fc=require('fast-check');
+  function conContrato(a,v,f=busquedaBinaria){
+    if(!Array.isArray(a)||!Number.isFinite(v)||Array.from(a).some((x,i)=>!Number.isFinite(x)||x<a[i-1])) throw Error('entrada');
+    const r=f(a,v);
+    if(r===-1?a.includes(v):!Number.isInteger(r)||a[r]!==v) throw Error('salida');
+    return r;
+  }
+  const numero=fc.integer({min:-50,max:50});
+  const lista=fc.array(numero).map(a=>a.sort((x,y)=>x-y));
+  const opciones={numRuns:500,seed:34};
+  it('equivale a búsqueda lineal',()=>fc.assert(fc.property(lista,numero,(a,x)=>(conContrato(a,x)!==-1)===a.includes(x)),opciones));
+  it('encuentra inserción',()=>fc.assert(fc.property(lista,numero,(a,x)=>conContrato([...a,x].sort((u,v)=>u-v),x)>=0),opciones));
+  it('rechaza entradas',()=>{
+    for(const a of [null,[2,1],[NaN],['1'],Array(2)]) expect(()=>conContrato(a,1)).toThrowError('entrada');
+    expect(()=>conContrato([],Infinity)).toThrow();
   });
-  // TODO: agrega otras propiedades
-});
-
-describe('Búsqueda binaria · pruebas de contrato', () => {
-  // TODO: pruebas que verifiquen que conContrato acepta entradas válidas y rechaza las inválidas
-});
-
-module.exports = { busquedaBinaria };
+  it('detecta falsos negativos y positivos',()=>{
+    expect(()=>conContrato([1],1,()=>-1)).toThrow();
+    expect(()=>conContrato([],1,()=>0)).toThrow();
+    expect(conContrato([],2)).toBe(-1);
+    expect(conContrato([2,2],2)).toBeGreaterThanOrEqual(0);
+  });
+}
