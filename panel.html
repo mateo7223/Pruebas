@@ -1,0 +1,42 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calidad de software · Mateo Álvarez</title>
+<style>
+body{font:16px/1.5 'Segoe UI',sans-serif;color:#112e43;background:#f3f6f8;margin:0}header{background:#102f44;color:white;padding:30px 6%}h1{margin:7px 0 14px;font-size:34px}small{letter-spacing:2px;color:#83e1ce}main{margin:24px 6%}button,input{font:inherit;border:1px solid #bfd2dc;padding:8px 14px;border-radius:6px;background:white;margin:3px;cursor:pointer}button.on,button:hover{background:#076963;color:white}section{overflow:auto;background:white;padding:15px 24px;border-radius:10px;margin-top:16px}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:9px;text-align:left;border-bottom:1px solid #e3eaf0}th{color:#08655d}i{display:inline-block;background:#1aa693;height:11px;border-radius:2px;margin-right:12px}h2{margin:8px 0}p{color:#425a69}b{color:#9af5df}input{width:220px}
+</style>
+<header><small>UIDE　 /　 MATEO ÁLVAREZ　 /　 1-SIN-6A</small><h1>Calidad de software</h1><div id="kpi"></div></header>
+<main><nav></nav><section><h2></h2><p></p><input placeholder="Filtrar filas" aria-label="Filtrar filas"><div id="zona"></div></section></main>
+<script>
+const d=/*DATOS*/,m=d.metricas,c=d.comparacion,t=d.total,r=m?.cobertura_vs_defectos[0];
+const fmt=x=>typeof x==='number'?Number(x.toPrecision(5)):String(x);
+kpi.innerHTML=[d.etapas.filter(x=>x.estado==='OK').length+'/8 etapas',fmt(t?.statements.pct)+' % sentencias',fmt(t?.branches.pct)+' % ramas',fmt(r?.puntaje)+' % mutación', (d.combinatoria?.pares??'—')+' pares'].map(x=>'<b>'+x+'</b>').join('　　 ');
+const tabs=[
+['Pipeline','Duración por etapa','Segundos de reloj. Los registros completos están en evidencias.',d.etapas,'segundos'],
+['Pruebas','Estabilidad en cinco rondas','Tiempo medio en milisegundos. La semilla de datos permanece fija.',m?.ejecucion,'tiempo_ms'],
+['Complejidad','Decisiones por prueba','Las tres cadenas comparten una plantilla de prueba.',m?.complejidad,'ciclomatica'],
+['Mutación','Cobertura y defectos sembrados','Solo se muta la búsqueda. El puntaje incluye expiraciones y excluye ignorados.',m?.cobertura_vs_defectos,'puntaje'],
+['Parqueadero','Orden de ejecución','Fallos sembrados en tarifas. AUC de reserva = '+fmt(d.combinatoria?.auc)+'. Prioridad = 60 % probabilidad + 40 % riesgo.',d.combinatoria?.casos,'prioridad'],
+['Comparación','Diez casos emparejados','Friedman p = '+fmt(c?.p)+'. Media en ms, varianza en ms². Desarrollo y mantenimiento simulados. ROI semestral como fracción.',c?.resumen,'media_ms'],
+['Confiabilidad','Semana 13 · escenario simulado','R = probabilidad de cero fallas. La barra representa R. MAE en fallas por semana.',d.modelo?.map(({serie,ajuste,validacion,...x})=>x),'R']];
+const q=s=>document.querySelector(s);
+function mostrar(i){
+ const [,titulo,nota,rows,key]=tabs[i];
+ document.querySelectorAll('button').forEach((b,j)=>b.classList.toggle('on',i===j));
+ q('h2').textContent=titulo;q('p').textContent=nota;
+ const filtro=q('input');filtro.value='';
+ filtro.oninput=()=>{
+ zona.replaceChildren();
+ if(!rows?.length){zona.textContent='Sin datos. Consulte el registro de la etapa.';return}
+ const tabla=document.createElement('table');zona.append(tabla);
+ const cab=tabla.insertRow();
+ for(const x of [key,...Object.keys(rows[0]).filter(a=>a!==key)]){
+ const th=document.createElement('th');th.textContent=x;cab.append(th)}
+ const max=Math.max(...rows.map(x=>x[key]),.000001);
+ for(const x of rows.filter(y=>Object.values(y).join(' ').toLowerCase().includes(filtro.value.toLowerCase()))){
+ const tr=tabla.insertRow(),td=tr.insertCell(),bar=document.createElement('i');
+ bar.style.width=(130*x[key]/max)+'px';td.style.whiteSpace='nowrap';td.append(bar,fmt(x[key]));
+ for(const a of Object.keys(rows[0]))if(a!==key)tr.insertCell().textContent=fmt(x[a]);
+ }};
+ filtro.oninput()
+}
+tabs.forEach(([s],i)=>{const b=document.createElement('button');b.textContent=s;b.onclick=()=>mostrar(i);q('nav').append(b)});mostrar(0)
+</script></html>

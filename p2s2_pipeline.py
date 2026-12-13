@@ -1,49 +1,52 @@
-# Parte 2 · Sección 2: pipeline de testing integral y dashboard de resultados.
-# Ejecuta cada etapa en orden, dice cuál pasó y cuál falló, y genera dashboard.html.
-# Ejecutar: python p2s2_pipeline.py
-import html                                         # escapar texto en el HTML
-import subprocess                                   # ejecutar cada herramienta
-import sys                                          # ruta del Python actual
-import time                                         # medir cuánto tarda cada etapa
+import json,subprocess,sys,time,os,shutil
+from pathlib import Path
 
-PY = f'"{sys.executable}"'                          # el mismo Python que ejecuta el pipeline
-
-ETAPAS = [  # (nombre, comando) · completa el resto de etapas que pide el enunciado
-    ("Análisis estático (ESLint)", 'npx eslint --no-config-lookup --rule "complexity: [warn, 5]" p1s1_framework_hibrido.spec.js p1s2_busqueda_avanzada.spec.js'),
-    ("Unitarias + cobertura (Jasmine + c8)", "npx c8 --reporter=text-summary --reporter=json-summary npx jasmine --config=jasmine.json"),
-    ("Mutación (Stryker)", "npx stryker run"),
-    ("Combinatorias", f"{PY} p2s1_combinatoria.py"),
-    # TODO: sin código: escribe un ejecutor que lea casos_sin_codigo.csv y pruebe cada fila contra tu
-    #       búsqueda binaria; así alguien sin programar agrega casos solo editando la tabla.
-    # TODO: predicción de confiabilidad (p3s2), comparación (p3s1) y métricas (p1s3)
-]
-
+PY=sys.executable
+NPM=shutil.which('npm.cmd' if os.name=='nt' else 'npm')
+ETAPAS=[
+ ('ESLint',[shutil.which('npx.cmd' if os.name=='nt' else 'npx'),'eslint','--no-config-lookup','--rule','complexity: [warn, 5]',*map(str,Path('.').glob('p1*.js'))],None),
+ ('Jasmine y c8',[NPM,'run','cobertura'],'coverage/coverage-summary.json'),
+ ('Stryker',[NPM,'run','mutacion'],'reports/mutation/mutation.json'),
+ ('Combinatoria',[PY,'p2s1_combinatoria.py'],'combinatoria.json'),
+ ('Casos CSV',['node','csv.js'],None),
+ ('Comparación',[PY,'p3s1_comparacion.py'],'comparacion.json'),
+ ('Confiabilidad',[PY,'p3s2_modelo_confiabilidad.py'],'modelo.json'),
+ ('Métricas',['node','p1s3_metricas.js'],'metricas.json')]
 
 def ejecutar():
-    resultados = []
-    for nombre, comando in ETAPAS:                  # una etapa tras otra
-        inicio = time.time()
-        r = subprocess.run(comando, shell=True, capture_output=True, text=True, encoding="utf-8", errors="replace")
-        ok = r.returncode == 0                      # 0 = la etapa pasó
-        resultados.append({"etapa": nombre, "ok": ok, "segundos": round(time.time() - inicio, 1)})
-        print(f"{'✓' if ok else '✗'} {nombre} ({resultados[-1]['segundos']} s)")
-        if not ok:
-            print((r.stdout + r.stderr)[-1500:])   # muestra por qué falló
+    resultados=[]
+    for i,(nombre,cmd,archivo) in enumerate(ETAPAS,1):
+        inicio=time.perf_counter()
+        if archivo: Path(archivo).unlink(missing_ok=True)
+        try:
+            r=subprocess.run(cmd,capture_output=True,encoding='utf8',errors='replace',timeout=360)
+            log=r.stdout+r.stderr
+            ok=r.returncode==0 and (not archivo or Path(archivo).is_file())
+        except Exception as exc:
+            ok,log=False,str(exc)
+        Path(f'evidencias/{i}.txt').write_text(log,encoding='utf8')
+        segundos=round(time.perf_counter()-inicio,3)
+        resultados.append(dict(etapa=nombre,estado='OK' if ok else 'ERROR',segundos=segundos))
+        print(nombre,resultados[-1]['estado'],segundos,flush=True)
+        if not ok: print(log[-600:])
     return resultados
 
-
 def dashboard(resultados):
-    filas = "".join(f"<tr><td>{html.escape(r['etapa'])}</td><td>{'✓' if r['ok'] else '✗'}</td><td>{r['segundos']}</td></tr>"
-                    for r in resultados)
-    # TODO: agrega al dashboard las métricas (metricas.json), la combinatoria, el modelo y la comparación.
-    # TODO: hazlo interactivo, como pide el enunciado (por ejemplo gráficos con Chart.js, pestañas o filtros).
-    with open("dashboard.html", "w", encoding="utf-8") as f:
-        f.write(f"<!doctype html><meta charset='utf-8'><title>Dashboard</title><h1>Dashboard de calidad</h1>"
-                f"<table border='1'><tr><th>Etapa</th><th>OK</th><th>s</th></tr>{filas}</table>")
-    print("Dashboard generado: dashboard.html")
-
-
-if __name__ == "__main__":
-    resultados = ejecutar()
+    datos={'etapas':resultados}
+    for _,_,ruta in ETAPAS:
+        if ruta and Path(ruta).exists():
+            valor=json.loads(Path(ruta).read_text(encoding='utf8'))
+            if '/' in ruta:
+                if ruta.startswith('coverage'): datos['total']=valor['total']
+                shutil.copyfile(ruta,'evidencias/'+Path(ruta).name)
+                continue
+            valor.pop('historial',None) if isinstance(valor,dict) else None
+            datos[Path(ruta).stem]=valor
+    plantilla=Path('panel.html').read_text(encoding='utf8')
+    Path('dashboard.html').write_text(plantilla.replace('/*DATOS*/',json.dumps(datos).replace('</','<\\/')),encoding='utf8')
+if __name__=='__main__':
+    Path('evidencias').mkdir(exist_ok=True)
+    resultados=ejecutar()
+    Path('evidencias/etapas.json').write_text(json.dumps(resultados,indent=2))
     dashboard(resultados)
-    sys.exit(0 if all(r["ok"] for r in resultados) else 1)  # el pipeline falla si alguna etapa falla
+    sys.exit(int(any(x['estado']!='OK' for x in resultados)))
