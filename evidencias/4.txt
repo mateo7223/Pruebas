@@ -1,0 +1,1 @@
+36 1.0 {'vehiculo': 'automóvil', 'pago': 'QR', 'minutos': 480, 'cliente': 'abonado', 'tarifa': 'preferencial', 'riesgo': 0.8999999999999999, 'probabilidad': np.float64(0.9912719211207881), 'prioridad': np.float64(0.9547631526724728), 'fallo': 1}

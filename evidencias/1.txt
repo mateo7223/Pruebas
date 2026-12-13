@@ -1,0 +1,9 @@
+
+C:\Users\mateo\Documents\Codex\2026-12-13\el-zip-de-recursos-evaluacion-contacto\work\repo\p1s2_busqueda_avanzada.spec.js
+  16:3  warning  Function 'conContrato' has a complexity of 8. Maximum allowed is 5  complexity
+
+C:\Users\mateo\Documents\Codex\2026-12-13\el-zip-de-recursos-evaluacion-contacto\work\repo\p1s3_metricas.js
+  47:93  warning  Arrow function has a complexity of 6. Maximum allowed is 5  complexity
+
+✖ 2 problems (0 errors, 2 warnings)
+

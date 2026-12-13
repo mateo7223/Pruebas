@@ -1,0 +1,233 @@
+{
+  "complejidad": [
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "cadena (plantilla)",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "aviso único por pedido",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "tipos y errores",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "equivale a búsqueda lineal",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "encuentra inserción",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "rechaza entradas",
+      "ciclomatica": 2
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "detecta falsos negativos y positivos",
+      "ciclomatica": 1
+    }
+  ],
+  "ejecucion": [
+    {
+      "prueba": "Pedido cadena 2",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 0.2,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prueba": "Pedido cadena 1",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 0.2,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prueba": "Pedido cadena 0",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 0.2,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "prueba": "tipos y errores",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 2,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        5,
+        0,
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "prueba": "aviso único por pedido",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 15.6,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        16,
+        13,
+        19,
+        16,
+        14
+      ]
+    },
+    {
+      "prueba": "encuentra inserción",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 6.4,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        7,
+        5,
+        6,
+        4,
+        10
+      ]
+    },
+    {
+      "prueba": "equivale a búsqueda lineal",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 6.8,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        4,
+        11,
+        8,
+        6,
+        5
+      ]
+    },
+    {
+      "prueba": "detecta falsos negativos y positivos",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 0.8,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        1,
+        2,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "prueba": "rechaza entradas",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 0.8,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        0,
+        1,
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "cobertura_vs_defectos": [
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "lineas": 100,
+      "ramas": 100,
+      "Ignored": 104,
+      "Survived": 2,
+      "Killed": 11,
+      "Timeout": 5,
+      "puntaje": 88.88888888888889
+    }
+  ]
+}

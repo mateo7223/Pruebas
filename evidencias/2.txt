@@ -1,0 +1,19 @@
+
+> cobertura
+> c8 --reporter=text --reporter=json-summary jasmine --config=jasmine.json
+
+Randomized with seed 08399
+Started
+.........
+
+
+9 specs, 0 failures
+Finished in 0.027 seconds
+Randomized with seed 08399 (jasmine --random=true --seed=08399)
+--------------------------------|---------|----------|---------|---------|-------------------
+File                            | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+--------------------------------|---------|----------|---------|---------|-------------------
+All files                       |     100 |    98.43 |     100 |     100 |                   
+ p1s1_framework_hibrido.spec.js |     100 |    96.55 |     100 |     100 | 22                
+ p1s2_busqueda_avanzada.spec.js |     100 |      100 |     100 |     100 |                   
+--------------------------------|---------|----------|---------|---------|-------------------

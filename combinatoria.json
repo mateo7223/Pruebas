@@ -1,0 +1,5205 @@
+{
+  "casos": [
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "riesgo": 0.8999999999999999,
+      "probabilidad": 0.9912719211207881,
+      "prioridad": 0.9547631526724728,
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "riesgo": 0.7,
+      "probabilidad": 0.9997850260819586,
+      "prioridad": 0.8798710156491751,
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "riesgo": 0.7000000000000001,
+      "probabilidad": 0.9965549205971533,
+      "prioridad": 0.877932952358292,
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "riesgo": 0.6000000000000001,
+      "probabilidad": 0.9979174593204546,
+      "prioridad": 0.8387504755922728,
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.7,
+      "probabilidad": 0.8988507487286028,
+      "prioridad": 0.8193104492371617,
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "riesgo": 0.5,
+      "probabilidad": 0.9276582094609251,
+      "prioridad": 0.7565949256765552,
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.4,
+      "probabilidad": 0.8841143827607209,
+      "prioridad": 0.6904686296564325,
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.4,
+      "probabilidad": 0.8786197779515325,
+      "prioridad": 0.6871718667709195,
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "riesgo": 0.5,
+      "probabilidad": 0.7037564505763453,
+      "prioridad": 0.6222538703458071,
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "riesgo": 0.8999999999999999,
+      "probabilidad": 0.11415979228446307,
+      "prioridad": 0.42849587537067785,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.4,
+      "probabilidad": 0.10856736010275174,
+      "prioridad": 0.22514041606165108,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "riesgo": 0.5,
+      "probabilidad": 0.003638750268519631,
+      "prioridad": 0.2021832501611118,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.5,
+      "probabilidad": 0.001463100662878505,
+      "prioridad": 0.20087786039772712,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.4,
+      "probabilidad": 0.002516103241467164,
+      "prioridad": 0.16150966194488034,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.4,
+      "probabilidad": 0.002343544881018549,
+      "prioridad": 0.16140612692861117,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "riesgo": 0.4,
+      "probabilidad": 0.002116819245339229,
+      "prioridad": 0.16127009154720356,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.4,
+      "probabilidad": 4.236822226716883e-05,
+      "prioridad": 0.16002542093336034,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.3,
+      "probabilidad": 0.055266688375917056,
+      "prioridad": 0.1531600130255502,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.3,
+      "probabilidad": 0.026680764535114743,
+      "prioridad": 0.13600845872106884,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "riesgo": 0.30000000000000004,
+      "probabilidad": 0.0047397795383323695,
+      "prioridad": 0.12284386772299945,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.3,
+      "probabilidad": 0.00036231324346987085,
+      "prioridad": 0.12021738794608192,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "riesgo": 0.3,
+      "probabilidad": 0.00010420624090392375,
+      "prioridad": 0.12006252374454235,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.3,
+      "probabilidad": 5.5914720434978886e-05,
+      "prioridad": 0.12003354883226099,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "riesgo": 0.2,
+      "probabilidad": 0.013657956304314078,
+      "prioridad": 0.08819477378258846,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "riesgo": 0.2,
+      "probabilidad": 0.008471595928335848,
+      "prioridad": 0.08508295755700153,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "riesgo": 0.2,
+      "probabilidad": 0.005593050010498238,
+      "prioridad": 0.08335583000629895,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "riesgo": 0.2,
+      "probabilidad": 0.004687690173903104,
+      "prioridad": 0.08281261410434188,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "riesgo": 0.2,
+      "probabilidad": 0.0029719908297118026,
+      "prioridad": 0.0817831944978271,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "riesgo": 0.1,
+      "probabilidad": 3.65463514421558e-05,
+      "prioridad": 0.040021927810865304,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "riesgo": 0.0,
+      "probabilidad": 0.00034344126024613556,
+      "prioridad": 0.00020606475614768133,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.0,
+      "probabilidad": 0.0003309584452594831,
+      "prioridad": 0.00019857506715568985,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.0,
+      "probabilidad": 0.00012098223709266352,
+      "prioridad": 7.258934225559811e-05,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.0,
+      "probabilidad": 0.0001127698543331739,
+      "prioridad": 6.766191259990434e-05,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.0,
+      "probabilidad": 7.336206352772379e-05,
+      "prioridad": 4.4017238116634275e-05,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.0,
+      "probabilidad": 6.217091913582479e-05,
+      "prioridad": 3.730255148149487e-05,
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "riesgo": 0.0,
+      "probabilidad": 5.980822986745355e-05,
+      "prioridad": 3.588493792047213e-05,
+      "fallo": 0
+    }
+  ],
+  "pares": 207,
+  "total": 1620,
+  "auc": 1.0,
+  "historial": [
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "efectivo",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 120,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "efectivo",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "efectivo",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "QR",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 30,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 60,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "crédito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "efectivo",
+      "minutos": 120,
+      "cliente": "corporativo",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "crédito",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "QR",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "débito",
+      "minutos": 480,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "corporativo",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "crédito",
+      "minutos": 240,
+      "cliente": "corporativo",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "débito",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "SUV",
+      "pago": "transferencia",
+      "minutos": 60,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "QR",
+      "minutos": 480,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "crédito",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camioneta",
+      "pago": "transferencia",
+      "minutos": 240,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "furgoneta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "regular",
+      "tarifa": "preferencial",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "efectivo",
+      "minutos": 1440,
+      "cliente": "abonado",
+      "tarifa": "promocional",
+      "fallo": 1
+    },
+    {
+      "vehiculo": "motocicleta",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "automóvil",
+      "pago": "transferencia",
+      "minutos": 30,
+      "cliente": "abonado",
+      "tarifa": "normal",
+      "fallo": 0
+    },
+    {
+      "vehiculo": "camión",
+      "pago": "transferencia",
+      "minutos": 120,
+      "cliente": "abonado",
+      "tarifa": "preferencial",
+      "fallo": 0
+    }
+  ]
+}

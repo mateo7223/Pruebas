@@ -1,0 +1,42 @@
+[
+  {
+    "etapa": "ESLint",
+    "estado": "OK",
+    "segundos": 1.251
+  },
+  {
+    "etapa": "Jasmine y c8",
+    "estado": "OK",
+    "segundos": 1.009
+  },
+  {
+    "etapa": "Stryker",
+    "estado": "OK",
+    "segundos": 15.53
+  },
+  {
+    "etapa": "Combinatoria",
+    "estado": "OK",
+    "segundos": 1.487
+  },
+  {
+    "etapa": "Casos CSV",
+    "estado": "OK",
+    "segundos": 0.057
+  },
+  {
+    "etapa": "Comparaci\u00f3n",
+    "estado": "OK",
+    "segundos": 5.887
+  },
+  {
+    "etapa": "Confiabilidad",
+    "estado": "OK",
+    "segundos": 1.39
+  },
+  {
+    "etapa": "M\u00e9tricas",
+    "estado": "OK",
+    "segundos": 1.18
+  }
+]

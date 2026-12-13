@@ -1,0 +1,91 @@
+# Guion de demostración · 15:00
+
+Antes de grabar, ejecuta el pipeline y activa el entorno. Abre VS Code, la presentación y el navegador. Los intervalos incluyen las acciones en pantalla. Ensaya con cronómetro y comprueba el audio.
+
+## 00:00–00:30 · Objetivo
+
+**¿Qué errores escapan a una suite con cobertura completa?**
+
+`Portada y agenda`
+
+Presenta tu nombre, la asignatura y la pregunta. Anticipa que vas a mostrar dos cambios del algoritmo que las pruebas aceptaron. Pasa por la agenda sin leerla.
+
+## 00:30–01:30 · Arquitectura
+
+**JavaScript ejecuta las pruebas de pedidos y búsqueda.**
+
+`git log --oneline`
+
+Abre la carpeta en VS Code. Ubica el primer commit con el material docente y los cambios por sección. Abre jasmine.json y enseña las dos suites. Sigue el recorrido desde los archivos Python hasta los resultados JSON y el panel HTML.
+
+## 01:30–03:00 · Framework híbrido
+
+**Tres pedidos comprueban el cálculo completo del importe.**
+
+`npx jasmine p1s1_framework_hibrido.spec.js`
+
+Abre p1s1 y señala la cadena de subtotal, impuesto y redondeo. Calcula tres unidades de 1,23 hasta llegar a 4,24. Ejecuta la suite. Muestra cómo el espía conserva argumentos y retornos. Enseña el generador de artículos con semilla 34 y el recuento de cien avisos.
+
+## 03:00–04:30 · Búsqueda binaria
+
+**Dos mutantes sobrevivieron con el 100 % de ramas cubiertas.**
+
+`npx jasmine p1s2_busqueda_avanzada.spec.js`
+
+Muestra la función de AA1. Explica qué significa devolver −1 y por qué se aceptan duplicados. Ejecuta las propiedades y abre evidencias/3.txt. Distingue once detecciones de cinco expiraciones. Explica por qué cambiar la desigualdad tras comprobar igualdad puede ser equivalente.
+
+## 04:30–06:00 · Métricas
+
+**Las nueve pruebas mantuvieron su resultado en cinco rondas.**
+
+`node p1s3_metricas.js`
+
+Abre metricas.json. Relaciona las siete definiciones con nueve pruebas ejecutadas. Señala el bucle con complejidad dos y compara su duración con la del aviso. Explica por qué cinco rondas con datos fijos aún pueden ocultar intermitencias. Contrasta ramas y mutación.
+
+## 06:00–08:00 · Combinatoria
+
+**36 casos cubrieron los 207 pares del parqueadero.**
+
+`python p2s1_combinatoria.py`
+
+Muestra los cinco factores de p2s1. Distingue el catálogo del PDF de AA2 y el parqueadero del resumen. Justifica la cota de seis vehículos por seis duraciones. Ejecuta el generador y abre combinatoria.json. Señala una fila con QR, los 600 antecedentes de laboratorio y la exclusión de las 36 filas. Explica los pesos del riesgo y por qué la AUC perfecta exige cautela.
+
+## 08:00–10:00 · Pipeline
+
+**Las ocho etapas terminaron correctamente.**
+
+`python p2s2_pipeline.py`
+
+Inicia el comando al comenzar el bloque. Mientras corre, muestra ETAPAS y abre casos_sin_codigo.csv. Lee la fila del arreglo vacío y explica el índice esperado. Regresa a la terminal, comprueba los ocho estados y abre evidencias/1.txt. Distingue advertencias y errores. Muestra qué archivo consume el dashboard y dónde se guarda el reporte de mutación.
+
+## 10:00–11:30 · Comparación
+
+**Las tres vías detectaron los mismos tres defectos de salida.**
+
+`python p3s1_comparacion.py`
+
+Presenta el CSV como alternativa docente a TestCraft. Abre ensayo.html y comparacion.json. Compara las diez entradas y explica la interacción de Selenium con el navegador. Lee el valor p actual, compáralo con 0,05 y aclara que los tiempos varían. Explica el ROI con 24 ciclos y distingue los costos simulados.
+
+## 11:30–13:00 · Confiabilidad
+
+**El modelo combinado perdió frente a la referencia simple.**
+
+`python p3s2_modelo_confiabilidad.py`
+
+Abre MODULOS y explica el origen simulado de las series. Traza la separación en la semana ocho. Compara la curva logarítmica con la que se aproxima a un límite. En modelo.json señala la esperanza de tarifas, su probabilidad de cero fallos y los errores de ambas alternativas.
+
+## 13:00–14:00 · Dashboard
+
+**El panel reúne siete vistas y permite filtrar los casos.**
+
+`Start-Process .\dashboard.html`
+
+Abre Pipeline y revisa la etapa más lenta. Pasa a Mutación y señala los supervivientes. En Parqueadero escribe QR, revisa las prioridades y limpia el filtro. Abre Confiabilidad y localiza la columna R.
+
+## 14:00–15:00 · Reflexión
+
+**La cobertura de pares es verificable y la predicción sigue en evaluación.**
+
+`Diapositivas 12 y 13`
+
+Resume la decisión de ejecutar CSV y Jasmine con cada cambio. Explica cuándo repetirías la mutación y qué aporta WebDriver. Propón medir reparaciones y recoger fallos por transacción. Muestra las fuentes y cierra retomando la pregunta inicial sobre los dos mutantes.
