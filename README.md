@@ -74,5 +74,12 @@ El inventario sintético incluye artículos en el límite de precio y artículos
 
 Se aplican las alternativas del documento Requisitos_y_Ejecucion. CSV sustituye a TestCraft. Los tres métodos comparten la función y los defectos de salida de defectos.js. Se cronometró una pasada por caso sin arranque. WebDriver incluye interacción con DOM. El ROI supone el mismo costo por minuto y no considera licencias. Para sustituir los supuestos mide creación y reparación mensual de cada vía, actualiza las tuplas de desarrollo y mantenimiento de p3s1 y repite. Sustituye MODULOS de p3s2 por doce conteos acumulados semanales, complejidad y uso medidos antes de cualquier decisión operativa. SciPy ajusta los modelos sin Frestimate ni SMERFS.
 
-El video requiere grabación personal y enlace. Guion_15_min.md contiene las acciones y tiempos. Revisa la explicación con tus palabras y actualiza el enlace en el apartado Demostración en video antes de publicar en Canvas.
+## Presentación y video
 
+El PowerPoint contiene las 13 diapositivas con notas para exponer. Presentacion_Mateo_Alvarez.pdf permite ver las láminas sin PowerPoint. Guion_15_min.md y Guia_grabacion_15_min_Mateo.pdf siguen los mismos tiempos y comandos. En la terminal de PowerShell define $py antes de empezar.
+
+```powershell
+$py = ".\.venv\Scripts\python.exe"
+```
+
+El video requiere grabación personal y enlace. Revisa la explicación con tus palabras y actualiza el enlace en el apartado Demostración en video del informe antes de publicar en Canvas.
