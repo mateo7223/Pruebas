@@ -1,4 +1,4 @@
-// Parte 1 · Sección 3: métricas avanzadas de calidad de las pruebas.
+// Medición de la calidad de las pruebas.
 // Complejidad ciclomática por prueba, pruebas inestables (flaky), tiempo de ejecución y relación cobertura/defectos.
 // Ejecutar: node p1s3_metricas.js   (antes: npm run cobertura y npm run mutacion)
 const fs = require('fs'); // leer y escribir archivos
@@ -63,7 +63,7 @@ function coberturaVsDefectos(){
   fs.writeFileSync('metricas.json', JSON.stringify(metricas, null, 2)); // lo usa el dashboard
   console.log(metricas);
   if (!metricas.complejidad.length || !metricas.ejecucion.length) { 
-    console.error('Faltan métricas por implementar');
+    console.error('No se registraron datos de complejidad o ejecución');
     process.exit(1);
   }
 })();

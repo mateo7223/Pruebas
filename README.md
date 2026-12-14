@@ -1,28 +1,25 @@
-# Evaluación en contacto con el docente
+# Pruebas de software en un catálogo de comercio electrónico
 
-Mateo Álvarez · UIDE · 1-SIN-6A · Miguel Angel Rosero Aguas
+Mateo Álvarez · UIDE · Diseño de Pruebas, Control de Calidad y Mantenimiento · 1-SIN-6A
 
-## Apertura rápida
+[Informe técnico](Alvarez_Mateo_Evaluacion_Contacto.pdf) · [Presentación](Presentacion_Mateo_Alvarez.pdf) · [Resultados de las pruebas](evidencias/)
 
-En la carpeta local Evaluacion_Contacto_Final abre dashboard.html con doble clic. Para ver el proyecto en VS Code abre esta carpeta completa. El entorno local ya tiene las dependencias. Para comprobar la evidencia sin modificarla ejecuta en la terminal de esa carpeta
+El proyecto evalúa la búsqueda binaria, el cálculo de pedidos y los filtros de un catálogo. La suite de Jasmine se complementa con pruebas de propiedades, contratos y mutación. El catálogo sirve para comparar dos órdenes de ejecución de las mismas 26 consultas.
 
-```powershell
-.\.venv\Scripts\python.exe auditoria.py
-npm.cmd test
-```
+## Resultados de referencia
+
+El archivo [dashboard.html](dashboard.html) se abre en el navegador después de descargar el repositorio. Las tablas se ordenan pulsando los encabezados. Los registros están en evidencias/. En la copia publicada se expresan las rutas locales de c8 y Stryker respecto a la raíz del proyecto. Las cifras y los estados se conservan.
 
 La ejecución de referencia registró 11 pruebas y 55 resultados estables. Se separó el contrato en validación de entrada y salida y se inicializaron los estados de mutación. El proxy de pruebas comprueba límites y cantidad de lecturas. La búsqueda comprueba primero la desigualdad y después la igualdad del pivote. La suite detectó 17 variantes por fallos de prueba y la eliminación del cuerpo del bucle provocó un tiempo agotado. No se modificó la configuración de Stryker.
 
 ## Reproducir en Windows y Visual Studio Code
 
-Extrae todo el ZIP en una ruta corta, por ejemplo C:\QA. Abre la carpeta que contiene package.json con Archivo > Abrir carpeta. Abre Terminal > Nueva terminal en PowerShell. Instala Node.js 22 o superior, Git y Python 3.12. Se probó con Node 26.14.0 y Python 3.12. La primera ejecución de Selenium puede descargar Chrome for Testing y ChromeDriver. Necesita Internet y acceso a la caché del usuario.
+Clona el repositorio con Git o extrae el ZIP en una ruta corta. Abre la carpeta que contiene package.json con Archivo > Abrir carpeta. Abre Terminal > Nueva terminal en PowerShell. Instala Node.js 22 o superior, Git y Python 3.12. Se probó con Node 26.14.0 y Python 3.12. La primera ejecución de Selenium puede descargar Chrome for Testing y ChromeDriver. Necesita Internet y acceso a la caché del usuario.
 
 ```powershell
-git log --oneline
 node --version
 npm.cmd ci
-$python = "$HOME\AppData\Local\Programs\Python\Python312\python.exe"
-& $python -m venv .venv
+python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe p2s2_pipeline.py
 .\.venv\Scripts\python.exe auditoria.py
@@ -30,7 +27,7 @@ $python = "$HOME\AppData\Local\Programs\Python\Python312\python.exe"
 Start-Process .\dashboard.html
 ```
 
-Si Python está en otra ubicación usa su ruta en $python. En esta máquina el alias python de Windows apuntaba a Microsoft Store. Para los comandos breves del guion usa la terminal con el intérprete del entorno seleccionado o ejecuta lo siguiente.
+Si Windows no reconoce python, utiliza la ruta del ejecutable de Python 3.12. Para ejecutar las etapas por separado en PowerShell, añade primero el entorno virtual a la ruta de la sesión.
 
 ```powershell
 $env:Path = "$PWD\.venv\Scripts;$env:Path"
@@ -47,7 +44,7 @@ python p3s2_modelo_confiabilidad.py
 
 ## Estructura y evidencia
 
-El primer commit contiene los recursos ya descomprimidos de Documents/proyecto. No se encontró el contenedor ZIP original. El cuaderno Colab conserva la secuencia y recibe el código actualizado. Solo se verificó el entorno Windows. La plantilla de Word está completa y tiene una copia con el nombre de entrega.
+El cuaderno Evaluacion_Contacto_Colab.ipynb contiene una versión para experimentar con los programas. La ejecución de referencia se realizó en Windows con Chrome y Selenium.
 
 La ejecución actualiza los JSON, dashboard.html y los registros de evidencias. verificar.py vuelve a generar el panel con las salidas existentes, comprueba el orden ascendente y descendente de la duración y captura imágenes. Para consultar la ejecución entregada sin modificarla, abre el HTML directamente. El informe recoge esa ejecución. Los tiempos, semillas de orden y expiraciones pueden variar. El historial Git permite recuperar la referencia. Usa git show HEAD:evidencias/etapas.json.
 
@@ -72,14 +69,4 @@ AA1 aporta la búsqueda binaria. AA2 aporta casos_pairwise.csv y los cinco facto
 
 El inventario sintético incluye artículos en el límite de precio y artículos agotados. Se simulan dos regresiones en filtros de domicilio y retiro. Las diez primeras consultas pasaron de cuatro a cinco casos fallidos después de priorizar. CP-16 quedó en la posición 12 y detectó el fallo en retiro. Usa Ctrl + F para buscar CP-16 en la página. El orden mejora la detección temprana en este ensayo y conviene ejecutar las 26 filas. La búsqueda, los filtros y los pedidos son módulos probados de manera independiente.
 
-Se aplican las alternativas del documento Requisitos_y_Ejecucion. CSV sustituye a TestCraft. Los tres métodos comparten la función y los defectos de salida de defectos.js. Se cronometró una pasada por caso sin arranque. WebDriver incluye interacción con DOM. El ROI supone el mismo costo por minuto y no considera licencias. Para sustituir los supuestos mide creación y reparación mensual de cada vía, actualiza las tuplas de desarrollo y mantenimiento de p3s1 y repite. Sustituye MODULOS de p3s2 por doce conteos acumulados semanales, complejidad y uso medidos antes de cualquier decisión operativa. SciPy ajusta los modelos sin Frestimate ni SMERFS.
-
-## Presentación y video
-
-El PowerPoint contiene las 13 diapositivas con notas para exponer. Presentacion_Mateo_Alvarez.pdf permite ver las láminas sin PowerPoint. Guion_15_min.md y Guia_grabacion_15_min_Mateo.pdf siguen los mismos tiempos y comandos. En la terminal de PowerShell define $py antes de empezar.
-
-```powershell
-$py = ".\.venv\Scripts\python.exe"
-```
-
-El video requiere grabación personal y enlace. Revisa la explicación con tus palabras y actualiza el enlace en el apartado Demostración en video del informe antes de publicar en Canvas.
+Se aplican las alternativas del documento Requisitos_y_Ejecucion. CSV sustituye a TestCraft. Los tres métodos comparten la función y los defectos de salida de defectos.js. Se cronometró una pasada por caso sin arranque. WebDriver incluye interacción con DOM. El ROI supone el mismo costo por minuto y no considera licencias. Los tiempos humanos de desarrollo y mantenimiento son supuestos del escenario. Las doce semanas de fallas, la complejidad y el uso de los módulos se simularon para comparar dos modelos de crecimiento con una referencia de una falla semanal. En esta prueba, la referencia obtuvo menor error en los tres módulos.

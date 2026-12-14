@@ -4,7 +4,7 @@
 
 [32m21:27:20 (18236) INFO ProjectReader[39m Found 1 of 56 file(s) to be mutated.
 [32m21:27:20 (18236) INFO Instrumenter[39m Instrumented 1 source file(s) with 165 mutant(s)
-[33m21:27:20 (18236) WARN DisableTypeChecksPreprocessor[39m Unable to disable type checking for file "C:\Users\mateo\Documents\Codex\2026-12-13\el-zip-de-recursos-evaluacion-contacto\work\repo\panel.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) SyntaxError: C:\Users\mateo\Documents\Codex\2026-12-13\el-zip-de-recursos-evaluacion-contacto\work\repo\panel.html: Unexpected token (2:17)
+[33m21:27:20 (18236) WARN DisableTypeChecksPreprocessor[39m Unable to disable type checking for file ".\panel.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) SyntaxError: .\panel.html: Unexpected token (2:17)
 
   1 |
 > 2 | const d=/*DATOS*/,m=d.metricas,c=d.comparacion,t=d.total,r=m?.cobertura_vs_defectos[0];
@@ -12,40 +12,40 @@
   3 | const fmt=x=>typeof x==='number'?Number(x.toPrecision(5)):String(x);
   4 | kpi.innerHTML=[d.etapas.filter(x=>x.estado==='OK').length+'/8 etapas',fmt(t?.statements.pct)+' % sentencias',fmt(t?.branches.pct)+' % ramas',fmt(r?.puntaje)+' % mutación', (d.combinatoria?.pares??'—')+' pares'].map(x=>'<b>'+x+'</b>').join('　　 ');
   5 | const tabs=[
-    at constructor (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:324:19)
-    at V8IntrinsicMixin.raise (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:6433:19)
-    at V8IntrinsicMixin.unexpected (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:6453:16)
-    at V8IntrinsicMixin.parseExprAtom (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:8280:22)
-    at V8IntrinsicMixin.parseExprAtom (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:4676:20)
-    at V8IntrinsicMixin.parseExprAtom (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:14171:45)
-    at V8IntrinsicMixin.parseExprSubscripts (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:7921:23)
-    at V8IntrinsicMixin.parseUpdate (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:7892:21)
-    at V8IntrinsicMixin.parseMaybeUnary (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:7872:23)
-    at V8IntrinsicMixin.parseMaybeUnaryOrPrivate (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:7737:61)
-    at V8IntrinsicMixin.parseExprOps (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:7741:23)
-    at V8IntrinsicMixin.parseMaybeConditional (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:7719:23)
-    at V8IntrinsicMixin.parseMaybeAssign (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:7668:21)
-    at file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:7637:39
-    at V8IntrinsicMixin.allowInAnd (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:9154:16)
-    at V8IntrinsicMixin.parseMaybeAssignAllowIn (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:7637:17)
-    at V8IntrinsicMixin.parseVar (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:10055:91)
-    at V8IntrinsicMixin.parseVarStatement (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:9901:10)
-    at V8IntrinsicMixin.parseStatementContent (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:9519:23)
-    at V8IntrinsicMixin.parseStatementLike (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:9434:17)
-    at V8IntrinsicMixin.parseModuleItem (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:9411:17)
-    at V8IntrinsicMixin.parseBlockOrModuleBlockBody (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:9987:36)
-    at V8IntrinsicMixin.parseBlockBody (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:9980:10)
-    at V8IntrinsicMixin.parseProgram (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:9273:10)
-    at V8IntrinsicMixin.parseTopLevel (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:9263:25)
-    at V8IntrinsicMixin.parse (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:14315:25)
-    at parse (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/parser/lib/index.js:14350:38)
-    at parser (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/core/lib/index-shared.js:2591:14)
+    at constructor (./node_modules/@babel/parser/lib/index.js:324:19)
+    at V8IntrinsicMixin.raise (./node_modules/@babel/parser/lib/index.js:6433:19)
+    at V8IntrinsicMixin.unexpected (./node_modules/@babel/parser/lib/index.js:6453:16)
+    at V8IntrinsicMixin.parseExprAtom (./node_modules/@babel/parser/lib/index.js:8280:22)
+    at V8IntrinsicMixin.parseExprAtom (./node_modules/@babel/parser/lib/index.js:4676:20)
+    at V8IntrinsicMixin.parseExprAtom (./node_modules/@babel/parser/lib/index.js:14171:45)
+    at V8IntrinsicMixin.parseExprSubscripts (./node_modules/@babel/parser/lib/index.js:7921:23)
+    at V8IntrinsicMixin.parseUpdate (./node_modules/@babel/parser/lib/index.js:7892:21)
+    at V8IntrinsicMixin.parseMaybeUnary (./node_modules/@babel/parser/lib/index.js:7872:23)
+    at V8IntrinsicMixin.parseMaybeUnaryOrPrivate (./node_modules/@babel/parser/lib/index.js:7737:61)
+    at V8IntrinsicMixin.parseExprOps (./node_modules/@babel/parser/lib/index.js:7741:23)
+    at V8IntrinsicMixin.parseMaybeConditional (./node_modules/@babel/parser/lib/index.js:7719:23)
+    at V8IntrinsicMixin.parseMaybeAssign (./node_modules/@babel/parser/lib/index.js:7668:21)
+    at ./node_modules/@babel/parser/lib/index.js:7637:39
+    at V8IntrinsicMixin.allowInAnd (./node_modules/@babel/parser/lib/index.js:9154:16)
+    at V8IntrinsicMixin.parseMaybeAssignAllowIn (./node_modules/@babel/parser/lib/index.js:7637:17)
+    at V8IntrinsicMixin.parseVar (./node_modules/@babel/parser/lib/index.js:10055:91)
+    at V8IntrinsicMixin.parseVarStatement (./node_modules/@babel/parser/lib/index.js:9901:10)
+    at V8IntrinsicMixin.parseStatementContent (./node_modules/@babel/parser/lib/index.js:9519:23)
+    at V8IntrinsicMixin.parseStatementLike (./node_modules/@babel/parser/lib/index.js:9434:17)
+    at V8IntrinsicMixin.parseModuleItem (./node_modules/@babel/parser/lib/index.js:9411:17)
+    at V8IntrinsicMixin.parseBlockOrModuleBlockBody (./node_modules/@babel/parser/lib/index.js:9987:36)
+    at V8IntrinsicMixin.parseBlockBody (./node_modules/@babel/parser/lib/index.js:9980:10)
+    at V8IntrinsicMixin.parseProgram (./node_modules/@babel/parser/lib/index.js:9273:10)
+    at V8IntrinsicMixin.parseTopLevel (./node_modules/@babel/parser/lib/index.js:9263:25)
+    at V8IntrinsicMixin.parse (./node_modules/@babel/parser/lib/index.js:14315:25)
+    at parse (./node_modules/@babel/parser/lib/index.js:14350:38)
+    at parser (./node_modules/@babel/core/lib/index-shared.js:2591:14)
     at parser.next (<anonymous>)
-    at parse (file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/node_modules/@babel/core/lib/index-shared.js:2918:17)
+    at parse (./node_modules/@babel/core/lib/index-shared.js:2918:17)
     at parse.next (<anonymous>)
-    at step (C:\Users\mateo\Documents\Codex\2026-12-13\el-zip-de-recursos-evaluacion-contacto\work\repo\node_modules\gensync\index.js:261:32)
-    at C:\Users\mateo\Documents\Codex\2026-12-13\el-zip-de-recursos-evaluacion-contacto\work\repo\node_modules\gensync\index.js:273:13
-    at async.call.result.err.err (C:\Users\mateo\Documents\Codex\2026-12-13\el-zip-de-recursos-evaluacion-contacto\work\repo\node_modules\gensync\index.js:223:11) {
+    at step (.\node_modules\gensync\index.js:261:32)
+    at .\node_modules\gensync\index.js:273:13
+    at async.call.result.err.err (.\node_modules\gensync\index.js:223:11) {
   code: 'BABEL_PARSE_ERROR',
   reasonCode: 'UnexpectedToken',
   loc: Position { line: 2, column: 17, index: 19 },
@@ -78,5 +78,5 @@ File                            |  total | covered | # killed | # timeout | # su
 All files                       | 100.00 |  100.00 |       17 |         1 |          0 |        0 |        0 |
  p1s2_busqueda_avanzada.spec.js | 100.00 |  100.00 |       17 |         1 |          0 |        0 |        0 |
 --------------------------------|--------|---------|----------|-----------|------------|----------|----------|
-[32m21:27:30 (18236) INFO JsonReporter[39m Your report can be found at: file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/reports/mutation/mutation.json
+[32m21:27:30 (18236) INFO JsonReporter[39m Your report can be found at: ./reports/mutation/mutation.json
 [32m21:27:30 (18236) INFO MutationTestExecutor[39m Done in 10 seconds.

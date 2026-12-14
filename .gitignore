@@ -8,3 +8,11 @@ __pycache__/
 .venv/
 *.pyc
 ~$*
+
+# Archivos locales de edición y preparación
+*.pptx
+*.docx
+Guia_grabacion_*.pdf
+Guion_*.md
+Matriz_34.md
+Alvarez_Mateo_Proyecto.zip

@@ -1,8 +1,8 @@
-// Parte 1 · Sección 1: mini-framework híbrido sobre Jasmine.
-// Agrega a Jasmine: espías personalizados, pruebas de integración automáticas y datos generados según el tipo.
+// Pruebas de integración de pedidos con Jasmine.
+// El espía registra los avisos sin enviarlos a clientes.
 // Ejecutar: npx jasmine p1s1_framework_hibrido.spec.js
 
-// ---------------- Sistema bajo prueba: una tienda pequeña (puedes usar el tuyo) ----------------
+// ---------------- Cálculo del pedido ----------------
 const subtotal = (items) => items.reduce((suma, i) => suma + i.precio * i.cantidad, 0); // suma precio × cantidad
 const conIva = (valor) => valor * 1.15;                                // agrega el IVA del 15 %
 const redondear = (valor) => Math.round(valor * 100) / 100;            // deja 2 decimales
