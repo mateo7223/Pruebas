@@ -49,7 +49,7 @@ python p3s2_modelo_confiabilidad.py
 
 El primer commit contiene los recursos ya descomprimidos de Documents/proyecto. No se encontró el contenedor ZIP original. El cuaderno Colab conserva la secuencia y recibe el código actualizado. Solo se verificó el entorno Windows. La plantilla de Word está completa y tiene una copia con el nombre de entrega.
 
-La ejecución actualiza los JSON, dashboard.html y los registros de evidencias. verificar.py vuelve a generar el panel con las salidas existentes, abre las pestañas y captura imágenes. Para consultar la ejecución entregada sin modificarla, abre el HTML directamente. El informe recoge esa ejecución. Los tiempos, semillas de orden y expiraciones pueden variar. El historial Git permite recuperar la referencia. Usa git show HEAD:evidencias/etapas.json.
+La ejecución actualiza los JSON, dashboard.html y los registros de evidencias. verificar.py vuelve a generar el panel con las salidas existentes, comprueba el orden ascendente y descendente de la duración y captura imágenes. Para consultar la ejecución entregada sin modificarla, abre el HTML directamente. El informe recoge esa ejecución. Los tiempos, semillas de orden y expiraciones pueden variar. El historial Git permite recuperar la referencia. Usa git show HEAD:evidencias/etapas.json.
 
 | Registro | Comprobación |
 |---|---|
@@ -70,7 +70,7 @@ Si falla una etapa, consulta su registro y repite el pipeline. Si Chrome no arra
 
 AA1 aporta la búsqueda binaria. AA2 aporta casos_pairwise.csv y los cinco factores del catálogo electrónico. AllPairsPy 2.5.1 reproduce las 26 filas de AA2 y compara sus valores antes de ordenar. Las 500 consultas posibles contienen 139 pares. Se reservan las 26 consultas originales y se entrenan los coeficientes con otras 300, sin solapamiento.
 
-El inventario sintético incluye artículos en el límite de precio y artículos agotados. Se simulan dos regresiones en filtros de domicilio y retiro. Las diez primeras consultas pasaron de cuatro a cinco casos fallidos después de priorizar. CP-16 quedó en la posición 12 y detectó el fallo en retiro. Filtra Tecnología en Catálogo para localizarlo. El orden mejora la detección temprana en este ensayo y conviene ejecutar las 26 filas. La búsqueda, los filtros y los pedidos son módulos probados de manera independiente.
+El inventario sintético incluye artículos en el límite de precio y artículos agotados. Se simulan dos regresiones en filtros de domicilio y retiro. Las diez primeras consultas pasaron de cuatro a cinco casos fallidos después de priorizar. CP-16 quedó en la posición 12 y detectó el fallo en retiro. Usa Ctrl + F para buscar CP-16 en la página. El orden mejora la detección temprana en este ensayo y conviene ejecutar las 26 filas. La búsqueda, los filtros y los pedidos son módulos probados de manera independiente.
 
 Se aplican las alternativas del documento Requisitos_y_Ejecucion. CSV sustituye a TestCraft. Los tres métodos comparten la función y los defectos de salida de defectos.js. Se cronometró una pasada por caso sin arranque. WebDriver incluye interacción con DOM. El ROI supone el mismo costo por minuto y no considera licencias. Para sustituir los supuestos mide creación y reparación mensual de cada vía, actualiza las tuplas de desarrollo y mantenimiento de p3s1 y repite. Sustituye MODULOS de p3s2 por doce conteos acumulados semanales, complejidad y uso medidos antes de cualquier decisión operativa. SciPy ajusta los modelos sin Frestimate ni SMERFS.
 

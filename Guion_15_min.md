@@ -119,15 +119,15 @@ Muestra MODULOS en p3s2_modelo_confiabilidad.py. Ejecuta el modelo y abre modelo
 
 `Start-Process .\dashboard.html`
 
-«Voy a volver al caso que se me habría escapado si hubiera parado después de diez consultas. Primero, en la vista Pipeline se ve cuánto tardó cada etapa. En la ejecución del informe, la mutación fue la más lenta.»
+«Voy a volver al caso que se me habría escapado si hubiera parado después de diez consultas. Primero, ordeno la tabla por duración con dos clics en su encabezado. En la ejecución del informe, la mutación fue la más lenta.»
 
-13:15–13:30. Pulsa Mutación. Muestra las columnas Killed, Timeout y Survived. Si alguna está fuera de la vista, desplázate horizontalmente.
+13:15–13:30. Baja a Cobertura y defectos sembrados. Señala Por prueba, Tiempo agotado y Supervivientes.
 
 «Aquí separo los fallos de prueba de los tiempos agotados. El total de supervivientes indica cuántos cambios escaparon a la suite.»
 
-13:30–13:50. Pulsa Catálogo, escribe Tecnología en Filtrar filas y localiza CP-16. Borra el filtro. A las 13:50 pasa a Confiabilidad y señala R.
+13:30–13:50. Con Ctrl + F busca CP-16. Pulsa Esc y señala el puesto 12. A las 13:50 pulsa Ctrl + Fin y muestra la probabilidad de cero fallas.
 
-«Aquí está CP-16. Pedí tecnología en stock para retirar y apareció un producto agotado. Esta consulta quedó en el puesto doce. En la última vista pueden ver el pronóstico y el error que medí con las semanas simuladas.»
+«Aquí está CP-16. Pedí tecnología en stock para retirar y apareció un producto agotado. Esta consulta quedó en el puesto doce. Al final de la página pueden ver el pronóstico y el error que medí con las semanas simuladas.»
 
 ## 12    14:00–14:45    Qué cambiaría en la próxima versión
 
