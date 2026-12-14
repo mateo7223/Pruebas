@@ -45,7 +45,7 @@ La ejecución actualiza los JSON, dashboard.html y los registros de evidencias. 
 | 1.txt | ESLint con umbral 5. Dos avisos de complejidad en el contrato y las métricas. |
 | 2.txt | Jasmine y c8 sobre los dos archivos completos, incluido código de prueba. |
 | 3.txt | Mutación de la búsqueda. El puntaje incluye Timeout. |
-| 4.txt | Parqueadero y regresión logística. combinatoria.json conserva las 600 observaciones de laboratorio. |
+| 4.txt | Catálogo y regresión logística. combinatoria.json conserva las 300 observaciones de laboratorio. |
 | 5.txt | Filas CSV. Cada valor contiene milisegundos y banderas de detección de tres defectos. |
 | 6.txt | CSV, Jasmine y Selenium sobre la misma búsqueda. |
 | 7.txt | Modelos por módulo, validación y proyección. |
@@ -57,8 +57,11 @@ Si falla una etapa, consulta su registro y repite el pipeline. Si Chrome no arra
 
 ## Interpretación
 
-AA1 aporta la búsqueda. El AA2 del PDF y ZIP adjuntos trabaja con catálogo de comercio electrónico. Los datos de parqueadero del texto del estudiante constituyen un escenario distinto. El informe documenta ambos. El generador verifica 207 pares. La clasificación usa resultados de tarifas con dos fallos artificiales. No existe historial operativo suministrado.
+AA1 aporta la búsqueda binaria. AA2 aporta casos_pairwise.csv y los cinco factores del catálogo electrónico. AllPairsPy 2.5.1 reproduce las 26 filas de AA2 y compara sus valores antes de ordenar. Las 500 consultas posibles contienen 139 pares. Se reservan las 26 consultas originales y se entrenan los coeficientes con otras 300, sin solapamiento.
+
+El inventario sintético incluye artículos en el límite de precio y artículos agotados. Se simulan dos regresiones en filtros de domicilio y retiro. Las diez primeras consultas pasaron de cuatro a cinco casos fallidos después de priorizar. CP-16 quedó en la posición 12 y detectó el fallo en retiro. Filtra Tecnología en Catálogo para localizarlo. El orden mejora la detección temprana en este ensayo y conviene ejecutar las 26 filas. La búsqueda, los filtros y los pedidos son módulos probados de manera independiente.
 
 Se aplican las alternativas del documento Requisitos_y_Ejecucion. CSV sustituye a TestCraft. Los tres métodos comparten la función y los defectos de salida de defectos.js. Se cronometró una pasada por caso sin arranque. WebDriver incluye interacción con DOM. El ROI supone el mismo costo por minuto y no considera licencias. Para sustituir los supuestos mide creación y reparación mensual de cada vía, actualiza las tuplas de desarrollo y mantenimiento de p3s1 y repite. Sustituye MODULOS de p3s2 por doce conteos acumulados semanales, complejidad y uso medidos antes de cualquier decisión operativa. SciPy ajusta los modelos sin Frestimate ni SMERFS.
 
 El video requiere grabación personal y enlace. Guion_15_min.md contiene las acciones y tiempos. Revisa la explicación con tus palabras y actualiza el enlace en la tabla de entregables antes de publicar en Canvas.
+

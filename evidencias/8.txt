@@ -38,10 +38,42 @@
   ],
   ejecucion: [
     {
-      prueba: 'Pedido cadena 2',
+      prueba: 'tipos y errores',
       inestable: false,
       fallas: 0,
-      tiempo_ms: 0.2,
+      tiempo_ms: 2,
+      estados: [Array],
+      tiempos: [Array]
+    },
+    {
+      prueba: 'equivale a búsqueda lineal',
+      inestable: false,
+      fallas: 0,
+      tiempo_ms: 3.4,
+      estados: [Array],
+      tiempos: [Array]
+    },
+    {
+      prueba: 'encuentra inserción',
+      inestable: false,
+      fallas: 0,
+      tiempo_ms: 4.8,
+      estados: [Array],
+      tiempos: [Array]
+    },
+    {
+      prueba: 'rechaza entradas',
+      inestable: false,
+      fallas: 0,
+      tiempo_ms: 0.6,
+      estados: [Array],
+      tiempos: [Array]
+    },
+    {
+      prueba: 'detecta falsos negativos y positivos',
+      inestable: false,
+      fallas: 0,
+      tiempo_ms: 0.4,
       estados: [Array],
       tiempos: [Array]
     },
@@ -62,10 +94,10 @@
       tiempos: [Array]
     },
     {
-      prueba: 'tipos y errores',
+      prueba: 'Pedido cadena 2',
       inestable: false,
       fallas: 0,
-      tiempo_ms: 2,
+      tiempo_ms: 0,
       estados: [Array],
       tiempos: [Array]
     },
@@ -73,39 +105,7 @@
       prueba: 'aviso único por pedido',
       inestable: false,
       fallas: 0,
-      tiempo_ms: 15.6,
-      estados: [Array],
-      tiempos: [Array]
-    },
-    {
-      prueba: 'encuentra inserción',
-      inestable: false,
-      fallas: 0,
-      tiempo_ms: 6.4,
-      estados: [Array],
-      tiempos: [Array]
-    },
-    {
-      prueba: 'equivale a búsqueda lineal',
-      inestable: false,
-      fallas: 0,
-      tiempo_ms: 6.8,
-      estados: [Array],
-      tiempos: [Array]
-    },
-    {
-      prueba: 'detecta falsos negativos y positivos',
-      inestable: false,
-      fallas: 0,
-      tiempo_ms: 0.8,
-      estados: [Array],
-      tiempos: [Array]
-    },
-    {
-      prueba: 'rechaza entradas',
-      inestable: false,
-      fallas: 0,
-      tiempo_ms: 0.8,
+      tiempo_ms: 7.2,
       estados: [Array],
       tiempos: [Array]
     }

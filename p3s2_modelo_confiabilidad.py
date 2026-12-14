@@ -6,7 +6,7 @@ from scipy.optimize import curve_fit
 MODULOS={
  'Búsqueda':([4,7,10,12,14,15,16,17,18,19,19,20],4,.45),
  'Pedidos':([3,6,8,10,11,12,13,14,14,15,16,16],1,.35),
- 'Tarifas':([5,9,12,15,17,19,21,22,23,24,25,26],3,.20)}
+ 'Filtros':([5,9,12,15,17,19,21,22,23,24,25,26],3,.20)}
 def modelo_estocastico(t,a,b):
     return a*(1-np.exp(-b*t))
 def modelo_logaritmico(t,a,b):

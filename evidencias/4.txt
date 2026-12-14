@@ -1,1 +1,1 @@
-36 1.0 {'vehiculo': 'automóvil', 'pago': 'QR', 'minutos': 480, 'cliente': 'abonado', 'tarifa': 'preferencial', 'riesgo': 0.8999999999999999, 'probabilidad': np.float64(0.9912719211207881), 'prioridad': np.float64(0.9547631526724728), 'fallo': 1}
+26 0.85 {'ID': 'CP-01', 'Categoría': 'Libros', 'Precio máximo': '25000 COP', 'Orden': 'Relevancia', 'Disponibilidad': 'En stock', 'Entrega': 'Domicilio', 'riesgo': 0.8999999999999999, 'probabilidad': np.float64(0.9539396492063521), 'prioridad': np.float64(0.9323637895238113), 'fallo': 1}

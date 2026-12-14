@@ -1,0 +1,27 @@
+ID,Categoría,Precio máximo,Orden,Disponibilidad,Entrega
+CP-01,Libros,25000 COP,Relevancia,En stock,Domicilio
+CP-02,Tecnología,50000 COP,Precio ascendente,Todas,Domicilio
+CP-03,Hogar,100000 COP,Precio descendente,Todas,Retiro
+CP-04,Ropa,200000 COP,Más recientes,En stock,Retiro
+CP-05,Deportes,Sin límite,Mejor valorados,En stock,Retiro
+CP-06,Deportes,200000 COP,Precio descendente,Todas,Domicilio
+CP-07,Ropa,100000 COP,Precio ascendente,En stock,Domicilio
+CP-08,Hogar,50000 COP,Relevancia,En stock,Retiro
+CP-09,Tecnología,25000 COP,Mejor valorados,Todas,Retiro
+CP-10,Libros,Sin límite,Más recientes,Todas,Domicilio
+CP-11,Libros,200000 COP,Precio ascendente,Todas,Retiro
+CP-12,Tecnología,100000 COP,Relevancia,Todas,Retiro
+CP-13,Hogar,Sin límite,Precio ascendente,Todas,Domicilio
+CP-14,Ropa,25000 COP,Precio descendente,Todas,Retiro
+CP-15,Deportes,50000 COP,Más recientes,Todas,Retiro
+CP-16,Tecnología,Sin límite,Precio descendente,En stock,Retiro
+CP-17,Deportes,25000 COP,Precio ascendente,Todas,Retiro
+CP-18,Ropa,50000 COP,Mejor valorados,Todas,Domicilio
+CP-19,Hogar,200000 COP,Mejor valorados,Todas,Retiro
+CP-20,Libros,100000 COP,Mejor valorados,Todas,Retiro
+CP-21,Libros,50000 COP,Precio descendente,Todas,Retiro
+CP-22,Hogar,25000 COP,Más recientes,Todas,Retiro
+CP-23,Ropa,Sin límite,Relevancia,Todas,Retiro
+CP-24,Deportes,100000 COP,Relevancia,Todas,Retiro
+CP-25,Tecnología,200000 COP,Relevancia,Todas,Retiro
+CP-26,Tecnología,100000 COP,Más recientes,Todas,Retiro

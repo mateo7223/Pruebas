@@ -2,14 +2,14 @@
 > cobertura
 > c8 --reporter=text --reporter=json-summary jasmine --config=jasmine.json
 
-Randomized with seed 08399
+Randomized with seed 84772
 Started
 .........
 
 
 9 specs, 0 failures
-Finished in 0.027 seconds
-Randomized with seed 08399 (jasmine --random=true --seed=08399)
+Finished in 0.029 seconds
+Randomized with seed 84772 (jasmine --random=true --seed=84772)
 --------------------------------|---------|----------|---------|---------|-------------------
 File                            | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
 --------------------------------|---------|----------|---------|---------|-------------------

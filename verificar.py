@@ -13,8 +13,8 @@ with webdriver.Chrome(options=o) as d:
     print(b.text,len(d.find_elements('tag name','tr')))
     if i in [0,4,6]: d.save_screenshot(f'evidencias/panel{i}.png')
     if i==4:
-        d.find_element('tag name','input').send_keys('QR')
-        assert 1<len(d.find_elements('tag name','tr'))<37
+        d.find_element('tag name','input').send_keys('Tecnología')
+        assert 1<len(d.find_elements('tag name','tr'))<27
 for f in ['comparacion','modelo','metricas']:
  x=json.load(open(f+'.json'))
  if f=='comparacion':print(x['resumen'],x['p'],x['Friedman'])

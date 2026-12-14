@@ -38,10 +38,70 @@
   ],
   "ejecucion": [
     {
-      "prueba": "Pedido cadena 2",
+      "prueba": "tipos y errores",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.2,
+      "tiempo_ms": 2,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        3,
+        3,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "prueba": "equivale a búsqueda lineal",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 3.4,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        6,
+        5,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "prueba": "encuentra inserción",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 4.8,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        2,
+        2,
+        6,
+        8,
+        6
+      ]
+    },
+    {
+      "prueba": "rechaza entradas",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 0.6,
       "estados": [
         "passed",
         "passed",
@@ -51,9 +111,29 @@
       ],
       "tiempos": [
         1,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "prueba": "detecta falsos negativos y positivos",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 0.4,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
         0,
         0,
-        0,
+        1,
+        1,
         0
       ]
     },
@@ -70,9 +150,9 @@
         "passed"
       ],
       "tiempos": [
+        0,
+        0,
         1,
-        0,
-        0,
         0,
         0
       ]
@@ -98,10 +178,10 @@
       ]
     },
     {
-      "prueba": "tipos y errores",
+      "prueba": "Pedido cadena 2",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 2,
+      "tiempo_ms": 0,
       "estados": [
         "passed",
         "passed",
@@ -110,38 +190,18 @@
         "passed"
       ],
       "tiempos": [
-        5,
         0,
-        1,
-        2,
-        2
+        0,
+        0,
+        0,
+        0
       ]
     },
     {
       "prueba": "aviso único por pedido",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 15.6,
-      "estados": [
-        "passed",
-        "passed",
-        "passed",
-        "passed",
-        "passed"
-      ],
-      "tiempos": [
-        16,
-        13,
-        19,
-        16,
-        14
-      ]
-    },
-    {
-      "prueba": "encuentra inserción",
-      "inestable": false,
-      "fallas": 0,
-      "tiempo_ms": 6.4,
+      "tiempo_ms": 7.2,
       "estados": [
         "passed",
         "passed",
@@ -151,70 +211,10 @@
       ],
       "tiempos": [
         7,
-        5,
-        6,
-        4,
-        10
-      ]
-    },
-    {
-      "prueba": "equivale a búsqueda lineal",
-      "inestable": false,
-      "fallas": 0,
-      "tiempo_ms": 6.8,
-      "estados": [
-        "passed",
-        "passed",
-        "passed",
-        "passed",
-        "passed"
-      ],
-      "tiempos": [
-        4,
-        11,
         8,
+        7,
         6,
-        5
-      ]
-    },
-    {
-      "prueba": "detecta falsos negativos y positivos",
-      "inestable": false,
-      "fallas": 0,
-      "tiempo_ms": 0.8,
-      "estados": [
-        "passed",
-        "passed",
-        "passed",
-        "passed",
-        "passed"
-      ],
-      "tiempos": [
-        1,
-        2,
-        0,
-        1,
-        0
-      ]
-    },
-    {
-      "prueba": "rechaza entradas",
-      "inestable": false,
-      "fallas": 0,
-      "tiempo_ms": 0.8,
-      "estados": [
-        "passed",
-        "passed",
-        "passed",
-        "passed",
-        "passed"
-      ],
-      "tiempos": [
-        0,
-        1,
-        0,
-        1,
-        2
+        8
       ]
     }
   ],

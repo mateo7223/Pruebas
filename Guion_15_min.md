@@ -44,11 +44,11 @@ Abre metricas.json. Relaciona las siete definiciones con nueve pruebas ejecutada
 
 ## 06:00–08:00 · Combinatoria
 
-**36 casos cubrieron los 207 pares del parqueadero.**
+**Las 26 consultas de AA2 volvieron a cubrir los 139 pares.**
 
 `python p2s1_combinatoria.py`
 
-Muestra los cinco factores de p2s1. Distingue el catálogo del PDF de AA2 y el parqueadero del resumen. Justifica la cota de seis vehículos por seis duraciones. Ejecuta el generador y abre combinatoria.json. Señala una fila con QR, los 600 antecedentes de laboratorio y la exclusión de las 36 filas. Explica los pesos del riesgo y por qué la AUC perfecta exige cautela.
+Muestra casos_pairwise.csv y los cinco factores. Explica cómo se reducen 500 combinaciones a 26. Ejecuta el generador y señala el cotejo con las filas originales. En combinatoria.json distingue las 300 consultas de entrenamiento de las 26 de reserva. Compara los cuatro fallos originales con los cinco detectados en las diez primeras filas priorizadas. Localiza CP-16 en el puesto 12 y explica por qué ejecutarías todas las filas.
 
 ## 08:00–10:00 · Pipeline
 
@@ -72,7 +72,7 @@ Presenta el CSV como alternativa docente a TestCraft. Abre ensayo.html y compara
 
 `python p3s2_modelo_confiabilidad.py`
 
-Abre MODULOS y explica el origen simulado de las series. Traza la separación en la semana ocho. Compara la curva logarítmica con la que se aproxima a un límite. En modelo.json señala la esperanza de tarifas, su probabilidad de cero fallos y los errores de ambas alternativas.
+Abre MODULOS y explica el origen simulado de las series. Traza la separación en la semana ocho. Compara la curva logarítmica con la que se aproxima a un límite. En modelo.json señala la esperanza de filtros, su probabilidad de cero fallos y los errores de ambas alternativas.
 
 ## 13:00–14:00 · Dashboard
 
@@ -80,7 +80,7 @@ Abre MODULOS y explica el origen simulado de las series. Traza la separación en
 
 `Start-Process .\dashboard.html`
 
-Abre Pipeline y revisa la etapa más lenta. Pasa a Mutación y señala los supervivientes. En Parqueadero escribe QR, revisa las prioridades y limpia el filtro. Abre Confiabilidad y localiza la columna R.
+Abre Pipeline y revisa la etapa más lenta. Pasa a Mutación y señala los supervivientes. En Catálogo escribe Tecnología, revisa las prioridades y limpia el filtro. Abre Confiabilidad y localiza la columna R.
 
 ## 14:00–15:00 · Reflexión
 

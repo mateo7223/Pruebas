@@ -4,3 +4,4 @@ scikit-learn
 # Opcional, solo en tu computadora para P3·S1: pip install selenium
 
 selenium
+allpairspy==2.5.1

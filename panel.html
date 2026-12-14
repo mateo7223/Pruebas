@@ -14,7 +14,7 @@ const tabs=[
 ['Pruebas','Estabilidad en cinco rondas','Tiempo medio en milisegundos. La semilla de datos permanece fija.',m?.ejecucion,'tiempo_ms'],
 ['Complejidad','Decisiones por prueba','Las tres cadenas comparten una plantilla de prueba.',m?.complejidad,'ciclomatica'],
 ['Mutación','Cobertura y defectos sembrados','Solo se muta la búsqueda. El puntaje incluye expiraciones y excluye ignorados.',m?.cobertura_vs_defectos,'puntaje'],
-['Parqueadero','Orden de ejecución','Fallos sembrados en tarifas. AUC de reserva = '+fmt(d.combinatoria?.auc)+'. Prioridad = 60 % probabilidad + 40 % riesgo.',d.combinatoria?.casos,'prioridad'],
+['Catálogo','Orden de ejecución','Fallos sembrados en filtros. AUC de reserva = '+fmt(d.combinatoria?.auc)+'. Prioridad = 60 % probabilidad + 40 % riesgo.',d.combinatoria?.casos,'prioridad'],
 ['Comparación','Diez casos emparejados','Friedman p = '+fmt(c?.p)+'. Media en ms, varianza en ms². Desarrollo y mantenimiento simulados. ROI semestral como fracción.',c?.resumen,'media_ms'],
 ['Confiabilidad','Semana 13 · escenario simulado','R = probabilidad de cero fallas. La barra representa R. MAE en fallas por semana.',d.modelo?.map(({serie,ajuste,validacion,...x})=>x),'R']];
 const q=s=>document.querySelector(s);
