@@ -2,6 +2,17 @@
 
 Mateo Álvarez · UIDE · 1-SIN-6A · Miguel Angel Rosero Aguas
 
+## Apertura rápida
+
+En la carpeta local Evaluacion_Contacto_Final abre dashboard.html con doble clic. Para ver el proyecto en VS Code abre esta carpeta completa. El entorno local ya tiene las dependencias. Para comprobar la evidencia sin modificarla ejecuta en la terminal de esa carpeta
+
+```powershell
+.\.venv\Scripts\python.exe auditoria.py
+npm.cmd test
+```
+
+La ejecución de referencia registró 11 pruebas y 55 resultados estables. Se separó el contrato en validación de entrada y salida y se inicializaron los estados de mutación. El proxy de pruebas comprueba límites y cantidad de lecturas. La búsqueda comprueba primero la desigualdad y después la igualdad del pivote. La suite detectó 17 variantes por fallos de prueba y la eliminación del cuerpo del bucle provocó un tiempo agotado. No se modificó la configuración de Stryker.
+
 ## Reproducir en Windows y Visual Studio Code
 
 Extrae todo el ZIP en una ruta corta, por ejemplo C:\QA. Abre la carpeta que contiene package.json con Archivo > Abrir carpeta. Abre Terminal > Nueva terminal en PowerShell. Instala Node.js 22 o superior, Git y Python 3.12. Se probó con Node 26.14.0 y Python 3.12. La primera ejecución de Selenium puede descargar Chrome for Testing y ChromeDriver. Necesita Internet y acceso a la caché del usuario.
@@ -42,7 +53,7 @@ La ejecución actualiza los JSON, dashboard.html y los registros de evidencias. 
 
 | Registro | Comprobación |
 |---|---|
-| 1.txt | ESLint con umbral 5. Dos avisos de complejidad en el contrato y las métricas. |
+| 1.txt | ESLint con umbral 5. Cero advertencias y cero errores. |
 | 2.txt | Jasmine y c8 sobre los dos archivos completos, incluido código de prueba. |
 | 3.txt | Mutación de la búsqueda. El puntaje incluye Timeout. |
 | 4.txt | Catálogo y regresión logística. combinatoria.json conserva las 300 observaciones de laboratorio. |
@@ -53,7 +64,7 @@ La ejecución actualiza los JSON, dashboard.html y los registros de evidencias. 
 
 En casos_sin_codigo.csv usa punto y coma, lista ascendente de enteros separados por espacios, objetivo e índice esperado. Asigna descripciones únicas. Para una lista vacía deja el segundo campo vacío. El ensayo de duplicados fija el índice de AA1. El contrato general acepta cualquier coincidencia.
 
-Si falla una etapa, consulta su registro y repite el pipeline. Si Chrome no arranca comprueba conexión y ejecuta python p3s1_comparacion.py con el entorno activo y Chrome instalado. El código de salida del pipeline es 1 si una etapa falla. ESLint permite avisos.
+Si falla una etapa, consulta su registro y repite el pipeline. Si Chrome no arranca comprueba conexión y ejecuta python p3s1_comparacion.py con el entorno activo y Chrome instalado. El código de salida del pipeline es 1 si una etapa falla. ESLint devuelve error ante cualquier aviso.
 
 ## Interpretación
 

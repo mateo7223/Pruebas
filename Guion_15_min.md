@@ -8,7 +8,7 @@ Antes de grabar, ejecuta el pipeline y activa el entorno. Abre VS Code, la prese
 
 `Portada y agenda`
 
-Presenta tu nombre, la asignatura y la pregunta. Anticipa que vas a mostrar dos cambios del algoritmo que las pruebas aceptaron. Pasa por la agenda sin leerla.
+Presenta tu nombre, la asignatura y la pregunta. Anticipa que vas a mostrar dos cambios del algoritmo que antes sobrevivían y cómo se corrigieron. Pasa por la agenda sin leerla.
 
 ## 00:30–01:30 · Arquitectura
 
@@ -28,19 +28,19 @@ Abre p1s1 y señala la cadena de subtotal, impuesto y redondeo. Calcula tres uni
 
 ## 03:00–04:30 · Búsqueda binaria
 
-**Dos mutantes sobrevivieron con el 100 % de ramas cubiertas.**
+**Los 18 mutantes quedaron detectados.**
 
 `npx jasmine p1s2_busqueda_avanzada.spec.js`
 
-Muestra la función de AA1. Explica qué significa devolver −1 y por qué se aceptan duplicados. Ejecuta las propiedades y abre evidencias/3.txt. Distingue once detecciones de cinco expiraciones. Explica por qué cambiar la desigualdad tras comprobar igualdad puede ser equivalente.
+Abre vigilar en p1s2. Explica cómo el arreglo vacío revela una lectura fuera de rango. Muestra por qué probar primero la desigualdad hace observable el cambio a menor o igual. Usa el ejemplo [4] con objetivo 4. Ejecuta la suite y abre evidencias/3.txt. Distingue 17 fallos de prueba del bucle vacío que agotó el tiempo.
 
 ## 04:30–06:00 · Métricas
 
-**Las nueve pruebas mantuvieron su resultado en cinco rondas.**
+**Las once pruebas mantuvieron su resultado en cinco rondas.**
 
 `node p1s3_metricas.js`
 
-Abre metricas.json. Relaciona las siete definiciones con nueve pruebas ejecutadas. Señala el bucle con complejidad dos y compara su duración con la del aviso. Explica por qué cinco rondas con datos fijos aún pueden ocultar intermitencias. Contrasta ramas y mutación.
+Abre metricas.json. Relaciona las nueve definiciones con once pruebas ejecutadas. Señala el bucle con complejidad dos y compara su duración con la del aviso. Explica por qué cinco rondas con datos fijos aún pueden ocultar intermitencias. Contrasta ramas y mutación.
 
 ## 06:00–08:00 · Combinatoria
 
@@ -56,7 +56,7 @@ Muestra casos_pairwise.csv y los cinco factores. Explica cómo se reducen 500 co
 
 `python p2s2_pipeline.py`
 
-Inicia el comando al comenzar el bloque. Mientras corre, muestra ETAPAS y abre casos_sin_codigo.csv. Lee la fila del arreglo vacío y explica el índice esperado. Regresa a la terminal, comprueba los ocho estados y abre evidencias/1.txt. Distingue advertencias y errores. Muestra qué archivo consume el dashboard y dónde se guarda el reporte de mutación.
+Inicia el comando al comenzar el bloque. Mientras corre, muestra ETAPAS y abre casos_sin_codigo.csv. Lee la fila del arreglo vacío y explica el índice esperado. Regresa a la terminal, comprueba los ocho estados y abre evidencias/1.txt. Verifica cero advertencias con el umbral original de cinco. Muestra qué archivo consume el dashboard y dónde se guarda el reporte de mutación.
 
 ## 10:00–11:30 · Comparación
 
@@ -80,7 +80,7 @@ Abre MODULOS y explica el origen simulado de las series. Traza la separación en
 
 `Start-Process .\dashboard.html`
 
-Abre Pipeline y revisa la etapa más lenta. Pasa a Mutación y señala los supervivientes. En Catálogo escribe Tecnología, revisa las prioridades y limpia el filtro. Abre Confiabilidad y localiza la columna R.
+Abre Pipeline y revisa la etapa más lenta. Pasa a Mutación y muestra que no hay supervivientes. En Catálogo escribe Tecnología, revisa las prioridades y limpia el filtro. Abre Confiabilidad y localiza la columna R.
 
 ## 14:00–15:00 · Reflexión
 

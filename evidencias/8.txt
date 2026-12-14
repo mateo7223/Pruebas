@@ -16,6 +16,16 @@
       ciclomatica: 1
     },
     {
+      archivo: 'p1s1_framework_hibrido.spec.js',
+      prueba: 'conserva y propaga errores de notificación',
+      ciclomatica: 1
+    },
+    {
+      archivo: 'p1s2_busqueda_avanzada.spec.js',
+      prueba: 'respeta límites y reconoce el pivote',
+      ciclomatica: 1
+    },
+    {
       archivo: 'p1s2_busqueda_avanzada.spec.js',
       prueba: 'equivale a búsqueda lineal',
       ciclomatica: 1
@@ -38,39 +48,7 @@
   ],
   ejecucion: [
     {
-      prueba: 'tipos y errores',
-      inestable: false,
-      fallas: 0,
-      tiempo_ms: 2,
-      estados: [Array],
-      tiempos: [Array]
-    },
-    {
-      prueba: 'equivale a búsqueda lineal',
-      inestable: false,
-      fallas: 0,
-      tiempo_ms: 3.4,
-      estados: [Array],
-      tiempos: [Array]
-    },
-    {
-      prueba: 'encuentra inserción',
-      inestable: false,
-      fallas: 0,
-      tiempo_ms: 4.8,
-      estados: [Array],
-      tiempos: [Array]
-    },
-    {
-      prueba: 'rechaza entradas',
-      inestable: false,
-      fallas: 0,
-      tiempo_ms: 0.6,
-      estados: [Array],
-      tiempos: [Array]
-    },
-    {
-      prueba: 'detecta falsos negativos y positivos',
+      prueba: 'Pedido cadena 2',
       inestable: false,
       fallas: 0,
       tiempo_ms: 0.4,
@@ -78,23 +56,23 @@
       tiempos: [Array]
     },
     {
-      prueba: 'Pedido cadena 1',
-      inestable: false,
-      fallas: 0,
-      tiempo_ms: 0.2,
-      estados: [Array],
-      tiempos: [Array]
-    },
-    {
       prueba: 'Pedido cadena 0',
       inestable: false,
       fallas: 0,
-      tiempo_ms: 0.2,
+      tiempo_ms: 0,
       estados: [Array],
       tiempos: [Array]
     },
     {
-      prueba: 'Pedido cadena 2',
+      prueba: 'Pedido cadena 1',
+      inestable: false,
+      fallas: 0,
+      tiempo_ms: 0.4,
+      estados: [Array],
+      tiempos: [Array]
+    },
+    {
+      prueba: 'detecta falsos negativos y positivos',
       inestable: false,
       fallas: 0,
       tiempo_ms: 0,
@@ -105,7 +83,55 @@
       prueba: 'aviso único por pedido',
       inestable: false,
       fallas: 0,
-      tiempo_ms: 7.2,
+      tiempo_ms: 7.6,
+      estados: [Array],
+      tiempos: [Array]
+    },
+    {
+      prueba: 'respeta límites y reconoce el pivote',
+      inestable: false,
+      fallas: 0,
+      tiempo_ms: 0.4,
+      estados: [Array],
+      tiempos: [Array]
+    },
+    {
+      prueba: 'equivale a búsqueda lineal',
+      inestable: false,
+      fallas: 0,
+      tiempo_ms: 4.6,
+      estados: [Array],
+      tiempos: [Array]
+    },
+    {
+      prueba: 'tipos y errores',
+      inestable: false,
+      fallas: 0,
+      tiempo_ms: 0.8,
+      estados: [Array],
+      tiempos: [Array]
+    },
+    {
+      prueba: 'conserva y propaga errores de notificación',
+      inestable: false,
+      fallas: 0,
+      tiempo_ms: 0.8,
+      estados: [Array],
+      tiempos: [Array]
+    },
+    {
+      prueba: 'encuentra inserción',
+      inestable: false,
+      fallas: 0,
+      tiempo_ms: 2.8,
+      estados: [Array],
+      tiempos: [Array]
+    },
+    {
+      prueba: 'rechaza entradas',
+      inestable: false,
+      fallas: 0,
+      tiempo_ms: 0.4,
       estados: [Array],
       tiempos: [Array]
     }
@@ -115,11 +141,12 @@
       archivo: 'p1s2_busqueda_avanzada.spec.js',
       lineas: 100,
       ramas: 100,
-      Ignored: 104,
-      Survived: 2,
-      Killed: 11,
-      Timeout: 5,
-      puntaje: 88.88888888888889
+      Killed: 17,
+      Timeout: 1,
+      Survived: 0,
+      Ignored: 147,
+      NoCoverage: 0,
+      puntaje: 100
     }
   ]
 }

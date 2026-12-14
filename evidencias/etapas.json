@@ -2,41 +2,41 @@
   {
     "etapa": "ESLint",
     "estado": "OK",
-    "segundos": 4.179
+    "segundos": 0.757
   },
   {
     "etapa": "Jasmine y c8",
     "estado": "OK",
-    "segundos": 0.756
+    "segundos": 0.719
   },
   {
     "etapa": "Stryker",
     "estado": "OK",
-    "segundos": 14.427
+    "segundos": 12.732
   },
   {
     "etapa": "Combinatoria",
     "estado": "OK",
-    "segundos": 1.275
+    "segundos": 1.304
   },
   {
     "etapa": "Casos CSV",
     "estado": "OK",
-    "segundos": 0.056
+    "segundos": 0.057
   },
   {
     "etapa": "Comparaci\u00f3n",
     "estado": "OK",
-    "segundos": 5.502
+    "segundos": 4.807
   },
   {
     "etapa": "Confiabilidad",
     "estado": "OK",
-    "segundos": 0.683
+    "segundos": 0.614
   },
   {
     "etapa": "M\u00e9tricas",
     "estado": "OK",
-    "segundos": 0.726
+    "segundos": 0.624
   }
 ]

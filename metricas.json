@@ -16,6 +16,16 @@
       "ciclomatica": 1
     },
     {
+      "archivo": "p1s1_framework_hibrido.spec.js",
+      "prueba": "conserva y propaga errores de notificación",
+      "ciclomatica": 1
+    },
+    {
+      "archivo": "p1s2_busqueda_avanzada.spec.js",
+      "prueba": "respeta límites y reconoce el pivote",
+      "ciclomatica": 1
+    },
+    {
       "archivo": "p1s2_busqueda_avanzada.spec.js",
       "prueba": "equivale a búsqueda lineal",
       "ciclomatica": 1
@@ -38,87 +48,7 @@
   ],
   "ejecucion": [
     {
-      "prueba": "tipos y errores",
-      "inestable": false,
-      "fallas": 0,
-      "tiempo_ms": 2,
-      "estados": [
-        "passed",
-        "passed",
-        "passed",
-        "passed",
-        "passed"
-      ],
-      "tiempos": [
-        3,
-        3,
-        1,
-        1,
-        2
-      ]
-    },
-    {
-      "prueba": "equivale a búsqueda lineal",
-      "inestable": false,
-      "fallas": 0,
-      "tiempo_ms": 3.4,
-      "estados": [
-        "passed",
-        "passed",
-        "passed",
-        "passed",
-        "passed"
-      ],
-      "tiempos": [
-        6,
-        5,
-        2,
-        2,
-        2
-      ]
-    },
-    {
-      "prueba": "encuentra inserción",
-      "inestable": false,
-      "fallas": 0,
-      "tiempo_ms": 4.8,
-      "estados": [
-        "passed",
-        "passed",
-        "passed",
-        "passed",
-        "passed"
-      ],
-      "tiempos": [
-        2,
-        2,
-        6,
-        8,
-        6
-      ]
-    },
-    {
-      "prueba": "rechaza entradas",
-      "inestable": false,
-      "fallas": 0,
-      "tiempo_ms": 0.6,
-      "estados": [
-        "passed",
-        "passed",
-        "passed",
-        "passed",
-        "passed"
-      ],
-      "tiempos": [
-        1,
-        1,
-        0,
-        1,
-        0
-      ]
-    },
-    {
-      "prueba": "detecta falsos negativos y positivos",
+      "prueba": "Pedido cadena 2",
       "inestable": false,
       "fallas": 0,
       "tiempo_ms": 0.4,
@@ -130,30 +60,10 @@
         "passed"
       ],
       "tiempos": [
+        1,
         0,
         0,
         1,
-        1,
-        0
-      ]
-    },
-    {
-      "prueba": "Pedido cadena 1",
-      "inestable": false,
-      "fallas": 0,
-      "tiempo_ms": 0.2,
-      "estados": [
-        "passed",
-        "passed",
-        "passed",
-        "passed",
-        "passed"
-      ],
-      "tiempos": [
-        0,
-        0,
-        1,
-        0,
         0
       ]
     },
@@ -161,7 +71,7 @@
       "prueba": "Pedido cadena 0",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 0.2,
+      "tiempo_ms": 0,
       "estados": [
         "passed",
         "passed",
@@ -171,14 +81,34 @@
       ],
       "tiempos": [
         0,
-        1,
+        0,
         0,
         0,
         0
       ]
     },
     {
-      "prueba": "Pedido cadena 2",
+      "prueba": "Pedido cadena 1",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 0.4,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        1,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "prueba": "detecta falsos negativos y positivos",
       "inestable": false,
       "fallas": 0,
       "tiempo_ms": 0,
@@ -201,7 +131,7 @@
       "prueba": "aviso único por pedido",
       "inestable": false,
       "fallas": 0,
-      "tiempo_ms": 7.2,
+      "tiempo_ms": 7.6,
       "estados": [
         "passed",
         "passed",
@@ -210,11 +140,131 @@
         "passed"
       ],
       "tiempos": [
+        9,
+        6,
         7,
         8,
-        7,
-        6,
         8
+      ]
+    },
+    {
+      "prueba": "respeta límites y reconoce el pivote",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 0.4,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        1,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "prueba": "equivale a búsqueda lineal",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 4.6,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        4,
+        6,
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "prueba": "tipos y errores",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 0.8,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        1,
+        1,
+        2,
+        0,
+        0
+      ]
+    },
+    {
+      "prueba": "conserva y propaga errores de notificación",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 0.8,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        0,
+        1,
+        2,
+        0,
+        1
+      ]
+    },
+    {
+      "prueba": "encuentra inserción",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 2.8,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        2,
+        2,
+        4,
+        3,
+        3
+      ]
+    },
+    {
+      "prueba": "rechaza entradas",
+      "inestable": false,
+      "fallas": 0,
+      "tiempo_ms": 0.4,
+      "estados": [
+        "passed",
+        "passed",
+        "passed",
+        "passed",
+        "passed"
+      ],
+      "tiempos": [
+        0,
+        0,
+        1,
+        0,
+        1
       ]
     }
   ],
@@ -223,11 +273,12 @@
       "archivo": "p1s2_busqueda_avanzada.spec.js",
       "lineas": 100,
       "ramas": 100,
-      "Ignored": 104,
-      "Survived": 2,
-      "Killed": 11,
-      "Timeout": 5,
-      "puntaje": 88.88888888888889
+      "Killed": 17,
+      "Timeout": 1,
+      "Survived": 0,
+      "Ignored": 147,
+      "NoCoverage": 0,
+      "puntaje": 100
     }
   ]
 }

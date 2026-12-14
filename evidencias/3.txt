@@ -2,9 +2,9 @@
 > mutacion
 > stryker run
 
-[32m21:22:57 (23904) INFO ProjectReader[39m Found 1 of 56 file(s) to be mutated.
-[32m21:22:57 (23904) INFO Instrumenter[39m Instrumented 1 source file(s) with 122 mutant(s)
-[33m21:22:57 (23904) WARN DisableTypeChecksPreprocessor[39m Unable to disable type checking for file "C:\Users\mateo\Documents\Codex\2026-12-13\el-zip-de-recursos-evaluacion-contacto\work\repo\panel.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) SyntaxError: C:\Users\mateo\Documents\Codex\2026-12-13\el-zip-de-recursos-evaluacion-contacto\work\repo\panel.html: Unexpected token (2:17)
+[32m21:27:20 (18236) INFO ProjectReader[39m Found 1 of 56 file(s) to be mutated.
+[32m21:27:20 (18236) INFO Instrumenter[39m Instrumented 1 source file(s) with 165 mutant(s)
+[33m21:27:20 (18236) WARN DisableTypeChecksPreprocessor[39m Unable to disable type checking for file "C:\Users\mateo\Documents\Codex\2026-12-13\el-zip-de-recursos-evaluacion-contacto\work\repo\panel.html". Shouldn't type checking be disabled for this file? Consider configuring a more restrictive "disableTypeChecks" settings (or turn it completely off with `false`) SyntaxError: C:\Users\mateo\Documents\Codex\2026-12-13\el-zip-de-recursos-evaluacion-contacto\work\repo\panel.html: Unexpected token (2:17)
 
   1 |
 > 2 | const d=/*DATOS*/,m=d.metricas,c=d.comparacion,t=d.total,r=m?.cobertura_vs_defectos[0];
@@ -52,10 +52,10 @@
   pos: 19,
   syntaxPlugin: undefined
 }
-[33m21:22:57 (23904) WARN DisableTypeChecksPreprocessor[39m (disable "warnings.preprocessorErrors" to ignore this warning
-[32m21:22:57 (23904) INFO ConcurrencyTokenProvider[39m Creating 15 test runner process(es).
-[32m21:22:58 (23904) INFO DryRunExecutor[39m Starting initial test run (jasmine test runner with "off" coverage analysis). This may take a while.
-[32m21:22:58 (23904) INFO DryRunExecutor[39m Initial test run succeeded. Ran 9 tests in 0 seconds (net 17 ms, overhead 34 ms).
+[33m21:27:20 (18236) WARN DisableTypeChecksPreprocessor[39m (disable "warnings.preprocessorErrors" to ignore this warning
+[32m21:27:20 (18236) INFO ConcurrencyTokenProvider[39m Creating 15 test runner process(es).
+[32m21:27:20 (18236) INFO DryRunExecutor[39m Starting initial test run (jasmine test runner with "off" coverage analysis). This may take a while.
+[32m21:27:20 (18236) INFO DryRunExecutor[39m Initial test run succeeded. Ran 11 tests in 0 seconds (net 23 ms, overhead 34 ms).
 
 All tests
   ✘ Pedido cadena 0 (covered 0)
@@ -63,28 +63,20 @@ All tests
   ✘ Pedido cadena 2 (covered 0)
   ✘ aviso único por pedido (covered 0)
   ✘ tipos y errores (covered 0)
-  ✓ equivale a búsqueda lineal (killed 11)
+  ✘ conserva y propaga errores de notificación (covered 0)
+  ✓ respeta límites y reconoce el pivote (killed 13)
+  ✓ equivale a búsqueda lineal (killed 4)
   ✘ encuentra inserción (covered 0)
   ✘ rechaza entradas (covered 0)
   ✘ detecta falsos negativos y positivos (covered 0)
 
-[Survived] ArithmeticOperator
-p1s2_busqueda_avanzada.spec.js:3:17
--     let derecha = arreglo.length - 1; // último candidato
-+     let derecha = arreglo.length + 1; // último candidato
-
-[Survived] EqualityOperator
-p1s2_busqueda_avanzada.spec.js:7:9
--       if (arreglo[medio] < objetivo) izquierda = medio + 1; // descarta izquierda
-+       if (arreglo[medio] <= objetivo) izquierda = medio + 1; // descarta izquierda
-
-Ran 0.69 tests per mutant on average.
+Ran 0.75 tests per mutant on average.
 --------------------------------|------------------|----------|-----------|------------|----------|----------|
                                 | % Mutation score |          |           |            |          |          |
 File                            |  total | covered | # killed | # timeout | # survived | # no cov | # errors |
 --------------------------------|--------|---------|----------|-----------|------------|----------|----------|
-All files                       |  88.89 |   88.89 |       11 |         5 |          2 |        0 |        0 |
- p1s2_busqueda_avanzada.spec.js |  88.89 |   88.89 |       11 |         5 |          2 |        0 |        0 |
+All files                       | 100.00 |  100.00 |       17 |         1 |          0 |        0 |        0 |
+ p1s2_busqueda_avanzada.spec.js | 100.00 |  100.00 |       17 |         1 |          0 |        0 |        0 |
 --------------------------------|--------|---------|----------|-----------|------------|----------|----------|
-[32m21:23:09 (23904) INFO JsonReporter[39m Your report can be found at: file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/reports/mutation/mutation.json
-[32m21:23:09 (23904) INFO MutationTestExecutor[39m Done in 12 seconds.
+[32m21:27:30 (18236) INFO JsonReporter[39m Your report can be found at: file:///C:/Users/mateo/Documents/Codex/2026-12-13/el-zip-de-recursos-evaluacion-contacto/work/repo/reports/mutation/mutation.json
+[32m21:27:30 (18236) INFO MutationTestExecutor[39m Done in 10 seconds.
