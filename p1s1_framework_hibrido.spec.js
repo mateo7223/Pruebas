@@ -56,3 +56,10 @@ it('tipos y errores',()=>{
   expect(()=>generar('otro')).toThrow();
   expect(espia()()).toBeUndefined();
 });
+
+it('conserva y propaga errores de notificación',()=>{
+  const error=new Error('envío fallido');
+  const aviso=espia(()=>{throw error;});
+  expect(()=>procesarPedido([],aviso)).toThrow(error);
+  expect(aviso.historial()[0].error).toBe(error);
+});

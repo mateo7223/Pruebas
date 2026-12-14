@@ -2,7 +2,7 @@
 // Complejidad ciclomática por prueba, pruebas inestables (flaky), tiempo de ejecución y relación cobertura/defectos.
 // Ejecutar: node p1s3_metricas.js   (antes: npm run cobertura y npm run mutacion)
 const fs = require('fs'); // leer y escribir archivos
-const Jasmine = require('jasmine'); // ejecutar Jasmine desde código
+
 
 const ARCHIVOS = ['p1s1_framework_hibrido.spec.js', 'p1s2_busqueda_avanzada.spec.js']; // pruebas a medir
 const REPETICIONES = 5; // veces que se ejecuta cada suite para detectar inestabilidad
@@ -46,9 +46,12 @@ function coberturaVsDefectos(){
   const c=require('./coverage/coverage-summary.json');
   return Object.entries(require('./reports/mutation/mutation.json').files).map(([archivo,f])=>{
     const {lines,branches}=Object.entries(c).find(([k])=>k.endsWith(archivo))[1];
-    const estados={};
-    for(const m of f.mutants) estados[m.status]=(estados[m.status]||0)+1;
-    return {archivo,lineas:lines.pct,ramas:branches.pct,...estados,puntaje:100*((estados.Killed||0)+(estados.Timeout||0))/(f.mutants.length-(estados.Ignored||0))};
+    const estados={Killed:0,Timeout:0,Survived:0,Ignored:0,NoCoverage:0};
+    for(const m of f.mutants) estados[m.status]=(estados[m.status]??0)+1;
+    const detectados=estados.Killed+estados.Timeout;
+    const evaluados=detectados+estados.Survived+estados.NoCoverage;
+    if(!evaluados)throw Error('Sin mutantes evaluados');
+    return {archivo,lineas:lines.pct,ramas:branches.pct,...estados,puntaje:100*detectados/evaluados};
   });
 }
 (async () => {

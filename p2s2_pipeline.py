@@ -4,7 +4,7 @@ from pathlib import Path
 PY=sys.executable
 NPM=shutil.which('npm.cmd' if os.name=='nt' else 'npm')
 ETAPAS=[
- ('ESLint',[shutil.which('npx.cmd' if os.name=='nt' else 'npx'),'eslint','--no-config-lookup','--rule','complexity: [warn, 5]',*map(str,Path('.').glob('p1*.js'))],None),
+ ('ESLint',[shutil.which('npx.cmd' if os.name=='nt' else 'npx'),'eslint','--max-warnings','0','--no-config-lookup','--rule','complexity: [warn, 5]',*map(str,Path('.').glob('p1*.js'))],None),
  ('Jasmine y c8',[NPM,'run','cobertura'],'coverage/coverage-summary.json'),
  ('Stryker',[NPM,'run','mutacion'],'reports/mutation/mutation.json'),
  ('Combinatoria',[PY,'p2s1_combinatoria.py'],'combinatoria.json'),
@@ -21,6 +21,7 @@ def ejecutar():
         try:
             r=subprocess.run(cmd,capture_output=True,encoding='utf8',errors='replace',timeout=360)
             log=r.stdout+r.stderr
+            if i==1 and not log and r.returncode==0: log='ESLint · 0 errores y 0 advertencias. Umbral de complejidad 5.'
             ok=r.returncode==0 and (not archivo or Path(archivo).is_file())
         except Exception as exc:
             ok,log=False,str(exc)

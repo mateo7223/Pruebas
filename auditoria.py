@@ -19,11 +19,11 @@ for i,j in itertools.combinations(range(5),2):
     conteo+=len(vistos)
 assert conteo==139
 m=leer('metricas')
-assert len(m['ejecucion'])==9 and all(x['estados']==['passed']*5 for x in m['ejecucion'])
+assert len(m['ejecucion'])==11 and all(x['estados']==['passed']*5 for x in m['ejecucion'])
 assert len(leer('evidencias/etapas'))==8 and all(x['estado']=='OK' for x in leer('evidencias/etapas'))
 assert all(len(x)==10 for x in leer('comparacion')['datos'].values())
 assert all(0<=x['R']<=1 and len(x['validacion'])==4 for x in leer('modelo'))
-print('OK | 139 pares | 26 casos independientes de entrenamiento | 45 pruebas | 8 etapas | 3 módulos')
+print('OK | 139 pares | 26 casos independientes de entrenamiento | 55 pruebas | 8 etapas | 3 módulos')
 
 import csv
 with open('casos_pairwise.csv',encoding='utf-8-sig') as f:
@@ -33,3 +33,9 @@ assert all(all(x[k]==v for k,v in ref.items()) for ref,x in zip(originales,orden
 assert len(c['historial'])==300
 for nombre,filas in [('AA2',orden),('Prioridad',c['casos'])]:
     print(nombre, sum(x['fallo'] for x in filas[:10]),'fallos en las primeras diez filas de',sum(x['fallo'] for x in filas),'fallos totales')
+
+mut=m['cobertura_vs_defectos'][0]
+assert mut['Survived']==mut['NoCoverage']==0 and mut['Killed']+mut['Timeout']==18
+assert mut['puntaje']==100
+assert all(leer('evidencias/coverage-summary')['total'][k]['pct']==100 for k in ['branches','statements','lines','functions'])
+print('Stryker',mut['Killed'],'por pruebas,',mut['Timeout'],'por tiempo, 0 supervivientes. Cobertura 100 %.')
